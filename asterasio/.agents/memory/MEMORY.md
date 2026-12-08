@@ -1,0 +1,2 @@
+- [Mob asset sizing](mob-asset-sizing.md) — preserve supplied SVG aspect ratios; do not alter mob radius except for rarity scaling.
+- [Code editing scope](code-editing-workflow.md) — Only update ChangelogPanel entries; leave all other app code untouched.

@@ -1,0 +1,126 @@
+修正(まとめて)
+1. third eye(renderer.ts)
+
+定数を足します(THIRD_EYE_RISE の近く)。
+
+const THIRD_EYE_SCALE = 0.4;        // 3つ目の大きさ(通常の目の1単位に対する倍率)
+const THIRD_EYE_PUPIL_TRAVEL = 4.5; // 3つ目の瞳が、窓の中で動く距離(アセット単位)
+// 目: flower-eye.svg の寸法で描く。 のコメントから、ctx.restore();(411行)までを、次に置き換えます。
+
+  // 目: flower-eye.svg の寸法で描く。瞳(白い楕円)は、入力の向きへ動き、目の枠の中だけに見える
+  ctx.save();
+  ctx.globalAlpha = playerAlpha;
+  const u = r * EYE_UNIT;
+  const eyeY = y - r * 0.2;
+  const eyes: [number, number][] = [[x - EYE_SPACING * u / 2, eyeY], [x + EYE_SPACING * u / 2, eyeY]];
+  const lookX = look ? look.x : Math.cos(angle);
+  const lookY = look ? look.y : Math.sin(angle);
+  for (const [ex, ey] of eyes) {
+    ctx.beginPath();
+    ctx.ellipse(ex, ey, EYE_SOCKET_RX * u, EYE_SOCKET_RY * u, 0, 0, Math.PI * 2);
+    ctx.fillStyle = "#111111";
+    ctx.fill();
+    ctx.strokeStyle = "#111111";
+    ctx.lineWidth = 0.5 * u;
+    ctx.stroke();
+    ctx.save();
+    ctx.beginPath();
+    ctx.ellipse(ex, ey, EYE_SOCKET_RX * u, EYE_SOCKET_RY * u, 0, 0, Math.PI * 2);
+    ctx.clip();
+    ctx.beginPath();
+    ctx.ellipse(ex + lookX * EYE_PUPIL_TRAVEL * u, ey + lookY * EYE_PUPIL_TRAVEL * u, EYE_PUPIL_RX * u, EYE_PUPIL_RY * u, 0, 0, Math.PI * 2);
+    ctx.fillStyle = "#eeeeee";
+    ctx.fill();
+    ctx.restore();
+  }
+  if (thirdEye) {
+    // 3つ目の目: third_eye.svg の形(黒い円 + 縦長のアーモンド形の窓 + 窓の中だけに見える白い瞳)
+    const u3 = u * THIRD_EYE_SCALE;
+    const cx = x, cy = eyeY - r * THIRD_EYE_RISE;
+    ctx.beginPath();
+    ctx.arc(cx, cy, 13.69 * u3, 0, Math.PI * 2);
+    ctx.fillStyle = "#000000";
+    ctx.fill();
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(cx, cy - 14.286 * u3);
+    ctx.bezierCurveTo(cx + 7.619 * u3, cy - 4.762 * u3, cx + 7.619 * u3, cy + 4.762 * u3, cx, cy + 14.286 * u3);
+    ctx.bezierCurveTo(cx - 7.619 * u3, cy + 4.762 * u3, cx - 7.619 * u3, cy - 4.762 * u3, cx, cy - 14.286 * u3);
+    ctx.clip();
+    ctx.beginPath();
+    ctx.arc(cx + lookX * THIRD_EYE_PUPIL_TRAVEL * u3, cy + lookY * THIRD_EYE_PUPIL_TRAVEL * u3, 7.143 * u3, 0, Math.PI * 2);
+    ctx.fillStyle = "#eeeeee";
+    ctx.fill();
+    ctx.restore();
+  }
+  ctx.restore();
+THIRD_EYE_RISE は、あなたが 0.3 にしている値を、そのまま使います。
+
+6・7.(renderer.ts の小さな修正)
+
+// 1528行: Math.PI) / 80  →  Math.PI) / 180
+(state.time * CUTTER_SPIN_DEG * Math.PI) / 180
+
+// 1328行: この行を、削除
+partsFor(mobParts([mob.name](http://mob.name/)), !!mob.summonerId);
+2. faster(update.ts)
+455行の直前に、定数を足して、2か所を置き換えます。
+
+const orbitSpeed = PETAL_ORBIT_SPEED + (state.passives?.orbitSpeedAdd ?? 0);
+for (let r = 0; r < rings; r++) ra[r] += (r % 2 === 0 ? 1 : -1) * baseDir * orbitSpeed * dt;   // 455行
+...
+petal.angle += orbitSpeed * dt;                                                               // 468行
+3. 固まりの粒の縮尺(Game.tsx)
+
+import { clusterSize, pieceCount, clusterScale } from "./orbitCopies";   // 26行
+...
+const cf = cl > 1
+  ? { cluster: cl, clusterIndex: k, radius: t.radius * clusterScale(cl) }
+  : { cluster: undefined, clusterIndex: undefined, radius: t.radius };    // 229行
+232行の list.push({ ...ex, … radius: t.radius, から、radius: t.radius, を削除してください(cf が、半径を決めます)。
+
+5. soil(passives.ts)
+
+// 削除: export const SOIL_RADIUS_ADD: Record<string, number> = { … };
+export const SOIL_RADIUS_ADD_EACH = 6; // soil 1個につき、花の半径に足す量(ワールド単位)。仮の値
+
+// computePassives の中
+case "soil": soil++; soilRad += SOIL_RADIUS_ADD_EACH; break;
+4. powder の動き(MobRenderer.ts)
+
+// 203行: PetalView に name を足す
+export type PetalView = Pick<ActivePetal, "x" | "y" | "radius" | "rarity" | "file" | "rendererId" | "spawnAnim" | "damageFlash" | "spinAngle"> & { name?: string };
+
+// ファイルの上のほうに足す
+const POWDER_DOTS: [number, number, number][] = [
+  [4.7, -10.65, 5.16], [-0.13, -11.56, 4.77], [4.7, -8.16, 7.51], [-10.25, 3.92, 3.79],
+  [-6.79, -0.59, 4.77], [-3.53, -5.68, 5.42], [8.56, 4.96, 5.49], [6.27, -4.64, 5.81],
+  [5.62, 0.46, 4.51], [-3.92, 5.68, 3.07], [4.18, 10.91, 5.42], [-0.59, -0.39, 3.27], [0.26, 5.29, 6.73],
+];
+const POWDER_FLOW_SPEED = 1.0; // 丸が流れる速さ
+const POWDER_FLOW_AMP = 1.0;   // 丸が動く幅
+
+// addPetal の上にメソッドを足す
+private addPowder(petal: PetalView, ingameScale: number, sa: number): boolean {
+  const L = this.petalRingLayer("#ffffff");
+  if (L < 0) return false;
+  while ((this.count + POWDER_DOTS.length) * FLOATS > this.data.length) this.grow();
+  const unit = (petal.radius * 2.2 * sa * ingameScale) / 32.655;
+  const t = (performance.now() / 1000) * POWDER_FLOW_SPEED;
+  const d = this.data;
+  const [fr, fw] = petal.damageFlash !== undefined && petal.damageFlash > 0 ? petalFlashAlphas(petal.damageFlash) : [0, 0];
+  for (let i = 0; i < POWDER_DOTS.length; i++) {
+    const [cx, cy, r] = POWDER_DOTS[i];
+    const w = 1.6 + 0.35 * (i % 5), ph = i * 2.399, a = (1.4 + 0.25 * (i % 4)) * POWDER_FLOW_AMP;
+    const x = cx + a * Math.cos(w * t + ph), y = cy + a * Math.sin(1.3 * w * t + ph * 0.7);
+    const rr = r * (1 + 0.07 * Math.sin(0.9 * w * t + ph));
+    writePartInstance(d, this.count * FLOATS, petal.x + x * unit, petal.y + y * unit, 1, 0, 1,
+      2 * rr * unit, 2 * rr * unit, 0, 0, PETAL_BASE + L, sa, 1, 0, 0, fr, fw);
+    this.count++;
+  }
+  return true;
+}
+
+// addPetal の先頭(468行の `if (sa <= 0) return true;` の次の行)に足す
+if ([petal.name](http://petal.name/) === "mysterioous_powder" || [petal.name](http://petal.name/) === "mysterious_powder") return this.addPowder(petal, ingameScale, sa);
+petalRingLayer が、"#ffffff" を受け付ける形(単色の丸の層を作る関数)になっているか、念のため、確認してください。ファイルを読んだ限り、色の文字列を受けて、丸を描く関数です。

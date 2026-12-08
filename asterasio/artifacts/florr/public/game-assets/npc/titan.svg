@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1482.251"
+   height="1482.251"
+   viewBox="0 0 392.17891 392.1789"
+   version="1.1"
+   id="svg1"
+   inkscape:export-filename="trader.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm" />
+  <defs
+     id="defs1">
+    <clipPath
+       id="dSwWqOrxfUcJ">
+      <path
+         fill="none"
+         stroke="none"
+         d="m 1590.6719,483.78516 a 81.000006,162.00001 0 1 1 -10e-5,-0.162"
+         id="path2-1" />
+    </clipPath>
+    <clipPath
+       id="tJrbBoVlpViD">
+      <path
+         fill="none"
+         stroke="none"
+         d="m 1968.6719,483.78516 a 81.000006,162.00001 0 1 1 -10e-5,-0.162"
+         id="path3-2" />
+    </clipPath>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g6572"
+       transform="matrix(0.26458333,0,0,0.26458333,-253.35086,32.369164)">
+      <g
+         id="g6571">
+        <path
+           fill="#535353"
+           stroke="none"
+           paint-order="stroke fill markers"
+           d="m 1674.3389,1359.9105 -83.1514,-62.4959 -98.394,33.7419 -46.284,-15.0386 -59.7694,-85.1323 -104.0049,1.6851 -39.3716,-28.6051 -30.5368,-99.4354 -99.4354,-30.5368 -28.6051,-39.3716 1.6851,-104.0049 -85.1323,-59.7694 -15.03855,-46.28403 33.74185,-98.39399 -62.49583,-83.15146 V 594.4521 l 62.49583,-83.15129 -33.74184,-98.39396 15.03854,-46.28402 85.1323,-59.76944 -1.685,-104.0051 28.6052,-39.37157 99.4353,-30.5366 30.5368,-99.43546 39.3716,-28.6051032 104.0048,1.6851338 59.7694,-85.1322886 46.284,-15.038567 98.394,33.74192 83.1514,-62.495905 h 48.666 l 83.1514,62.49591 98.394,-33.741914 46.284,15.038568 59.7694,85.1323436 104.0048,-1.6851801 39.3716,28.6051055 30.5368,99.435457 99.4353,30.53671 28.6052,39.37152 -1.6851,104.00507 85.1323,59.76943 15.0386,46.28402 -33.7419,98.39401 62.4959,83.15145 -1e-4,48.66595 -62.4958,83.15108 33.7419,98.39396 -15.0385,46.28404 -85.1323,59.76944 1.685,104.00508 -28.6052,39.3716 -99.4353,30.5367 -30.5368,99.4354 -39.3715,28.6051 -104.0051,-1.685 -59.7695,85.1323 -46.2841,15.0385 -98.3936,-33.7419 -83.1515,62.4959 z"
+           id="path441" />
+        <path
+           fill="#666666"
+           stroke="none"
+           paint-order="stroke fill markers"
+           d="m 2291.9969,618.78517 a 593.32505,593.32505 0 1 1 -3e-4,-0.59332"
+           id="path442" />
+        <path
+           fill="none"
+           stroke="#111111"
+           paint-order="fill stroke markers"
+           d="m 1536.6719,888.78515 q 162,135.00005 324,-1e-5"
+           stroke-linecap="round"
+           stroke-miterlimit="10"
+           stroke-width="40.5"
+           stroke-dasharray="none"
+           id="path451-4" />
+      </g>
+      <g
+         clip-path="none"
+         id="g450">
+        <path
+           fill="#111111"
+           stroke="none"
+           paint-order="stroke fill markers"
+           d="m 1590.6719,483.78516 a 81.000006,162.00001 0 1 1 -10e-5,-0.162"
+           id="path444" />
+        <g
+           clip-path="url(#dSwWqOrxfUcJ)"
+           id="g445">
+          <path
+             fill="#eeeeee"
+             stroke="none"
+             paint-order="stroke fill markers"
+             d="m 1645.6676,483.94466 a 81.000006,81.000006 0 1 1 0,-0.081"
+             id="path445" />
+        </g>
+        <path
+           fill="none"
+           stroke="#111111"
+           paint-order="fill stroke markers"
+           d="m 1590.6719,483.78516 a 81.000006,162.00001 0 1 1 -10e-5,-0.162"
+           stroke-linecap="round"
+           stroke-miterlimit="10"
+           stroke-width="27"
+           stroke-dasharray="none"
+           id="path446" />
+        <path
+           fill="#111111"
+           stroke="none"
+           paint-order="stroke fill markers"
+           d="m 1968.6719,483.78516 a 81.000006,162.00001 0 1 1 -10e-5,-0.162"
+           id="path448" />
+        <g
+           clip-path="url(#tJrbBoVlpViD)"
+           id="g449">
+          <path
+             fill="#eeeeee"
+             stroke="none"
+             paint-order="stroke fill markers"
+             d="m 2023.6676,483.94466 a 81.000006,81.000006 0 1 1 0,-0.081"
+             id="path449" />
+        </g>
+        <path
+           fill="none"
+           stroke="#111111"
+           paint-order="fill stroke markers"
+           d="m 1968.6719,483.78516 a 81.000006,162.00001 0 1 1 -10e-5,-0.162"
+           stroke-linecap="round"
+           stroke-miterlimit="10"
+           stroke-width="27"
+           stroke-dasharray="none"
+           id="path450" />
+      </g>
+    </g>
+  </g>
+</svg>

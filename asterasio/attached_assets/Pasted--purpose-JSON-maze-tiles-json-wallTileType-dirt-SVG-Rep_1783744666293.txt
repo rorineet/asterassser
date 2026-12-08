@@ -1,0 +1,82 @@
+{
+"purpose": "マップJSON(maze_tiles.json等)のwallTileTypeラベルを、実際のdirtタイルSVG画像に変換するための対応表。Replit Agentはこのファイルを見て、壁の描画コードを実装すること。",
+
+"howToRead": [
+"1. マップJSON内の各マスについて、wallTileType(壁側)またはtileType(通路側)を見る",
+"2. wallTileTypeがnull/undefinedのマス(=通路)は、地面用のスプライト(grass等、別途指定)を貼る",
+"3. wallTileTypeに値が入っているマスは、下記tileMappingの対応表に従ってSVGファイル名を選ぶ",
+"4. rotationDegreeの指定に従い、選んだSVGを回転させてから配置する"
+],
+
+"svgSpecs": {
+"allTilesSize": "256x256のviewBox。1マスがそのままこのサイズに対応する想定",
+"dirt_c_0.svg": "単色の茶色い塗りつぶし正方形。壁の「地の色」。回転不要、常にそのまま使う",
+"dirt_l_0.svg": "直線の境界線を縁取る飾り(ストローク)。dirt_c_0の上に重ねて使う",
+"dirt_tl_0.svg": "曲がり角(convex corner)の境界線飾り。dirt_c_0の上に重ねて使う",
+"dirt_tri_0.svg": "3方向(T字)の境界線飾り。dirt_c_0の上に重ねて使う"
+},
+
+"renderingRule": "壁マスは必ず2枚重ねで描画する: ① 背景として dirt_c_0.svg を敷く → ② その上に、tileMappingで決まった境界線飾りSVGを、指定した回転角度で重ねて描画する。wall_innerのみ②を省略してよい(周囲が全部壁なので境界線が見えないため)。",
+
+"tileMapping": {
+"wall_inner": {
+"description": "上下左右すべて壁に囲まれている(通路に面していない内部の壁)",
+"baseSvg": "dirt_c_0.svg",
+"overlaySvg": null,
+"rotationDegree": 0,
+"note": "境界線が外から見えないため、飾りは不要。地の色だけでOK"
+},
+"wall_straight_h": {
+"description": "横方向の直線の壁(上下が壁、左右どちらかが通路に面している横長の壁)",
+"baseSvg": "dirt_c_0.svg",
+"overlaySvg": "dirt_l_0.svg",
+"rotationDegree": 90,
+"note": "dirt_l_0はデフォルトで縦方向の境界線として描かれているため、横方向にするには90度回転させる"
+},
+"wall_straight_v": {
+"description": "縦方向の直線の壁(左右が壁、上下どちらかが通路に面している縦長の壁)",
+"baseSvg": "dirt_c_0.svg",
+"overlaySvg": "dirt_l_0.svg",
+"rotationDegree": 0,
+"note": "dirt_l_0のデフォルト向き(縦)をそのまま使う"
+},
+"wall_corner": {
+"description": "壁の曲がり角(隣接する壁が2方向、かつ直線ではなくL字型に隣り合っている)",
+"baseSvg": "dirt_c_0.svg",
+"overlaySvg": "dirt_tl_0.svg",
+"rotationDegree": "0/90/180/270のいずれか。どちらの2方向が壁かによって決まる(下記rotationLogic参照)",
+"note": "4方向の角パターンを1枚のSVGの回転だけでカバーする"
+},
+"wall_tjunction": {
+"description": "壁が3方向に伸びているT字路",
+"baseSvg": "dirt_c_0.svg",
+"overlaySvg": "dirt_tri_0.svg",
+"rotationDegree": "0/90/180/270のいずれか。通路に面していない1方向を基準に回転角度を決める",
+"note": "4方向のT字パターンを1枚のSVGの回転だけでカバーする"
+},
+"wall_end": {
+"description": "壁の先端(通路に突き出た1マスだけの壁、隣接する壁が1方向以下)",
+"baseSvg": "dirt_c_0.svg",
+"overlaySvg": "dirt_tl_0.svg",
+"rotationDegree": "隣接する壁の方向に応じて計算(wall_cornerと同じロジックを流用可能)",
+"note": "専用のSVGが無いため、暫定的にdirt_tl_0(角)を流用する。見た目に違和感があれば別途対応"
+}
+},
+
+"rotationLogicExplanation": {
+"wall_corner": "上下左右のうち、どの2方向が壁でどの2方向が通路かを判定し、通路側が向いている方角の組み合わせで回転角度を決める。例: 上と左が壁、下と右が通路 → 右下方向に開いた角として1つの回転角度に対応させる。4パターン(上+左, 上+右, 下+左, 下+右)をそれぞれ0/90/180/270度に割り当てる",
+"wall_tjunction": "上下左右のうち、壁でない(通路に面している)1方向を特定し、その方向に応じて回転角度を決める。4パターン(通路が上/下/左/右のどれか)をそれぞれ0/90/180/270度に割り当てる",
+"implementationNote": "具体的な角度とどの方角を対応させるかは、実際にdirt_tl_0.svg / dirt_tri_0.svgを1枚ずつ見て、どの向きがデフォルト(0度)なのか目視確認してから、4方向の対応表をコード内に定数として持たせること"
+},
+
+"otherBiomeTilesets": {
+"note": "同梱のzipには、desert(砂漠)、ocean(海)、hel(地獄)、sewage(下水)、grass/grass2(草)、castle等、他のバイオーム用タイルセットも同梱されている。それぞれ _c(中央/塗りつぶし)、_l(直線境界)、_tl(角境界)、_tri(T字境界)、_b/_t/_r(辺のみ、片側だけの境界)という命名規則にほぼ従っているため、同じrenderingRuleとtileMappingの考え方をバイオームごとに横展開できる",
+"biomeToSvgPrefix": {
+"Garden": "grass または grass2",
+"Desert": "desert",
+"Sewers": "sewage",
+"Hel": "hel",
+"Ocean": "ocean(ただし_l/_tl/_tri命名が無く、ocean_overlay_0.svgのみ。別途確認が必要)"
+}
+}
+}

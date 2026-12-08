@@ -1,0 +1,57 @@
+{
+  "collisionResolutionPhysics": {
+    "problem": "重なり(めり込み)を1フレームで一気に解消すると、重なりが深いほど急激な速度で弾き飛ばされる不自然な挙動(「ビュン」という動き)が起きる。位置だけを毎フレーム少しずつ動かす方式だけでは、速度がめり込む方向を向いたままだと再度めり込みが再発し、細かい振動(ジッター)が起きることがある",
+
+    "coreApproach": {
+      "step1_detectOverlap": {
+        "description": "2つの円形当たり判定について、重なり量(overlap)と、押し出すべき方向(normal)を計算する",
+        "formula": "distance = 中心間の距離; overlap = (半径A + 半径B) - distance; normal = (中心Bから中心Aへの単位ベクトル)",
+        "note": "重なり判定は円形同士を前提とする(このゲームの当たり判定は基本円形のため)。overlapが0以下なら重なっていないので、以降の処理は不要"
+      },
+
+      "step2_positionCorrection": {
+        "description": "重なりを、1フレームで一気にではなく、毎フレーム一定割合だけ徐々に解消する",
+        "correctionPercent": 0.2,
+        "massBasedDistribution": {
+          "formula": "pushRatioA = massB / (massA + massB), pushRatioB = massA / (massA + massB)",
+          "wallException": "壁は質量無限大として扱う。壁は一切動かず、モブ・プレイヤー・召喚ミニオン側だけが押し出される"
+        },
+        "appliedFormula": "positionA += normal * overlap * correctionPercent * pushRatioA; positionB -= normal * overlap * correctionPercent * pushRatioB;"
+      },
+
+      "step3_velocityCorrection": {
+        "description": "位置をずらすだけでなく、めり込む方向に向いていた速度成分も打ち消す(これがないと、次のフレームで再び同じ方向に進んで振動しやすくなる)",
+        "method": "各オブジェクトの現在速度ベクトルを、normal方向の成分とそれ以外の成分に分解する。normal方向の成分のうち、相手にめり込む方向を向いている分だけをゼロに近づける",
+        "pseudocode": "const velAlongNormal = dotProduct(relativeVelocity, normal); if (velAlongNormal < 0) { const impulse = -velAlongNormal * (1 + restitution) / (1/massA + 1/massB); velocityA += normal * impulse / massA; velocityB -= normal * impulse / massB; }"
+      },
+
+      "step4_restitution": {
+        "description": "反発係数(restitution)。衝突時に軽く跳ね返るか、ヌルっと止まるかの「手触り」を決めるパラメータ",
+        "recommendedValue": 0.1,
+        "note": "0に近いほど「ぶつかったら勢いを完全に失って止まる」感触、1に近いほど「ビリヤードの球のように弾む」感触になる。florr.io系のもっさりした生物の押し合いには、低め(0.05〜0.2程度)を推奨。実装後に手触りを見て調整すること"
+      }
+    },
+
+    "multiObjectHandling": {
+      "problem": "3体以上のオブジェクトが同時に重なっている(団子状態)場合、1組ずつ順番に解決すると、解決した組み合わせが別の重なりを再発させ、振動が起きることがある",
+      "solution": "1フレーム内で、全ての重なりペアを検出した後、位置補正の反復回数を複数回(例: 3〜5回)行う「反復法(iterative solver)」を採用する。1回で完璧に全部解決しようとせず、軽い補正を複数回繰り返すことで、団子状態でも自然に収束させる",
+      "iterationCount": "1フレームあたり3〜5回程度の反復から開始し、動作を見ながら調整する"
+    },
+
+    "performanceConsideration": {
+      "note": "大量のモブが密集する場面(小部屋に大量湧き等)を想定し、全モブ×全モブの総当たりで重なり判定を行うと計算量が膨大になる。server_authority_checklist.jsonや空間分割の考え方(近いモブ同士のみ判定する)と組み合わせて実装すること。反復法(3〜5回)を全モブに対して行うため、特にこの最適化が重要になる"
+    },
+
+    "applicableCombinations": [
+      "モブ × モブ",
+      "モブ × プレイヤー",
+      "モブ × 召喚ミニオン",
+      "召喚ミニオン × 召喚ミニオン",
+      "モブ × 壁(壁は質量無限大)",
+      "プレイヤー × 壁(壁は質量無限大)",
+      "召喚ミニオン × 壁(壁は質量無限大)"
+    ],
+
+    "implementationNote": "全ての組み合わせに同一の衝突解決ロジック(位置補正+速度補正+反発係数)を適用することで、実装の一貫性を保つ。壁との衝突のみ、壁側のmassを無限大とみなす特殊ケースとして処理する"
+  }
+}

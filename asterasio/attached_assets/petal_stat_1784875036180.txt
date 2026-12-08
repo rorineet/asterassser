@@ -1,0 +1,133 @@
+[ペタル名] [d=damage(1粒あたり)] [h=health（ペタルの体力）] [r=reload(s) (~s + ~s の場合、後者はセカンドリロードである。] [特殊ステータス(あれば)] (あれば補足)
+basic d 10.0 h 10.0 r 2.5
+light d 13.0 h 5.0 r 0.8 (補足:commonでは1粒、unusualからは2粒、epicからは3粒、mythicからは5粒で、それぞれダメージ/粒数です。
+rock d 22.0 h 30.0 r 3.0
+stinger d 100.0 h 1.0 r 10.0(補足:commonでは1粒、mythicからは3粒、ultraからは5粒で、それぞれダメージ/粒数です。
+wing d 20.0 h 10.0 r 3.0
+sand d 5.0 h 1.3 r 1.5 (補足：sandはレアリティ問わず4粒で構成されているため、実際の総ダメージは4倍)
+rice d 4.0 h 1.0 r 0.1
+corn d 8.0 h 200.0 r 7.0
+coin d 15.0 h 10.0 r 2.5
+fragment d 1.0 h 1.0 r 10.0 (補足：fragmentはcommon~mythicが一粒、ultraは2粒、superからは3粒である。
+sawblade d 9720.0 h 6075.0 r 2.5 (補足:sawbladeはmythicからしか存在しないため、これはmythicのステータスである。
+orange d 24.0 h 20.0 r 1.5 (補足：orangeはレアリティ問わず3粒で構成されている。
+heavy d 117.0 h 1350.0 r 10.0 (補足：heavyはrareからしか存在しないため、これはrareのステータスである
+card d 115 h 220 r 2.5 (補足：cardはrareからしか存在しないため、これはrareのステータスである
+claw d 5.0 h 10.0 r 3.5 extra damage 100.0 (補足:extra damageは敵の体力が80%以上の時のみに適用される。extra damageのレアリティ間のダメージの伸びはdamageと同じ３倍。
+bone d 14.0 h 10.0 r 2.5s armor 10.0 (補足:armorのレアリティ間の伸びはdamageと同じ3倍
+tomato d 5.0~70.0 h 10.0 r 2.5s + 1.0s (補足、リロード自体は2.5sで終わるが、1s経つまでに時間とともにサイズ・攻撃力がまして１秒で最大になる。
+blood stinger d 100.0 h 2.0 r 5.0s self damage 5.0 (補足:(補足:commonでは1粒、mythicからは3粒、ultraからは5粒で、それぞれダメージ/粒数です。また、レアリティ間のselfダメージの伸びはdamageと同じ３倍。
+bur d 5.0 h 5.0 r 2.0 armor debuff 1.5 (補足:burはヒットした相手をarmor debuffによりarmorを下げることができ、効果は３秒続く。２回ヒットさせても最大値は使ってるarmor debuff１個分のみで、蓄積はされない。armor debuffもレアリティ間の差は3倍である。
+dice d 10.0 h 10.0 r 2.5 critical chance 5.0% (補足:diceがヒットした時に5%の確率でダメージが35倍になる。critical chanceは全レアリティにおいて同じ確率である。
+battery lightning damage 12.0 r 2.5 bounces 2 charges 3 (補足:batteryに体力はなく、lightning damageはアーマーを無視してダメージが入る。アーマー無視版damageだと考えて良い。chargesはプレイヤー本体がモブや飛翔物と接触した時に電撃を放つ。３回放つとペタルは壊れ再リロードに入る。bouncesは連鎖はモブが近くにいる時にそのモブにもダメージが入る仕様。centipedeやleechといったいくつかのセグメントで構成されたモブにもすべての部位にそれぞれ連鎖する。chargesはレアリティ間で同じ。bouncesはcommonで2,unusualで3,rareで4,epicで5,legendaryで6,mythicで7,ultraで8,superで9,uniqueで10
+chip d 7.0 h 1.0 r 2.5 evasion 90% (補足:evasionは回避率で、ペタルがダメージを受けた時にそのダメージを90%でchipはダメージを受けることを回避できるということ。evasionは全レアリティで90%
+glass d 22.0 r 2.5 interval 1 second (補足:glassは壊れることがないが、一度ダメージを与えると1sの間同じモブにヒットしてもダメージが入らない。ただしleechはcentipedeといった複数部位存在する場合部位ごとにヒットする。このペタルは特殊で軌道上からずれることはない。吸い付きはない。
+domino d 0~36.0 h 32.0 r 1.0 (補足:0~6の数字を２回引き、それを掛け算したものがダメージとなる。ペタルがリロードされる度に出目が変化する。
+laser d 5 lightning damage 50/s h 26.6 r 5.0 (補足:防御ペタルの１から物体を貫通するレーザーを照射し続けるペタル。レーザー部分はlightning damageで、飛び道具に対してはダメージを与えられない。
+triangle d 5.0 + 4.0 per triangle h 10.0 r 2.0 (補足:同じレアリティのTriangleを装備している分だけ全ての同レアtriangleの攻撃力が装備中上昇する。ダメージはtriangleの0.8倍のダメージが一個につき増えていく。
+iris d 15.0 g 15.0 poison 70.0/s r 4.0 (補足:poisonはアーマーを貫通する毒ダメージを与えることができる。毒ダメージは3秒継続するが、複数ヒットしても上限ダメージは変わらない。タイマーリセットのみ。蓄積なし。また、このペタルはunusualからのため、ステータスはunusualのもの
+lightning lightning damage 36.0 r 2.5 bouces 3 (補足:lightning damageはアーマーを貫通し、mobに直接当てると電撃を放つ。ペタル本体のダメージはない。bouces:電撃は敵から近くにいる敵へ移り、複数の敵にダメージを与えられる。unusualで3,rareで4,epicで5,legendaryで6,mythicで7,ultraで8,superで9,uniqueで10。また、lightningはunusualからあるため、このステータスはunusualのものである。
+pearl d 60.0 h 150.0 r 4.0s + 0.5s (補足:このペタルはunusualからあり、ステータスはunusualのものである。また、リロードが完了した状態で攻撃状態になるとpearlはちょっとだけ飛んでそこに設置される。扱いづらいということ。攻撃状態を解除すると戻ってくる。
+privet h 0.1 r 2.5s extra poison 2.0s (補足:このペタルはunusualからあり、ステータスはunusualのものである。このペタルはダメージはなく、ヒットしたモブ一定時間毒ダメージの時間を延長することができる。時間はヒットする度に蓄積される。extra poisonは全レアリティで2.0sで、reloadはunusualで2.5s,rareで1.8s,epicで1.2s,legendaryで0.9s,mythicで0.8s,ultraで0.4s,superで0.3s,uniqueで0.2s
+bubble h 1.0 r 2.0s + 0.7s (補足:防御状態で破裂し、その衝撃で花を破裂した反対方向へと移動させる。reloadはcommonで2.0+0.7,unusualで1.8+0.6,rareで1.5+0.5,epicで1.2+0.4,legendaryで1.0+0.3,mythicで0.8+0.2,ultraで0.5+0.1,superで0.2+0.1,uniqueで0+0.01
+clover d 10.0 h 10.0 r 2.5 luck 0.1 (補足:luckはdiceのcriticalの率や、モブの湧き率を上昇させます。100→100.9%など。luckはcommonで0.1,unusualで0.2,rareで0.3,epicで0.4,legendaryで0.5,mythicで0.6,ultraで0.7,superで0.8,uniqueで0.9。なお、ひとりひとつしか装備できず、湧き率のみ周りのプレイヤーと効果は足し算される。
+bulb d 5.0 h 10.0 r 1.0 radius 300.0 (補足:radiusはモブから発見される距離を大きくすることができる。なお数値は２個装備しても増えない。radiusのレアリティ間はdamageと同じで3倍づつ増える。
+cog d 19.0 h 13.0 r 2.5 (補足:装備するとペタルの回転が間欠的(カクカク動くよう)になる
+dust d 4.3 h 1.7 r 0.8 (補足:全レアリティで3粒ある。
+poo d 15.0 h 15.0 r 2.5 mob agro range -43.75% (補足:このペタルはunusualからで、ステータスはunusualのものである。また、mob agro rangeはunusualから-43.75,rareで-57.81,epicで-68.36,legendaryで-76.27,mythicで-82.2,ultraで-86.65,superで-90.5,uniqueで-100%である。また、装備中にのみ効果があり、リロード中は効果がない。
+magnet d 9.0 h 270.0 r 1.5s pickup range +240 (補足:このペタルはrareからで、ステータスはrareのものである。pickup rangeはrareで240,epicで420,legendaryで600,mythicで780,ultraで960,superで1140,uniqueで1320。ペタルの回収範囲を広げることができる。効果は重複せず、一つしか装備できない。
+yin yang d 90.0 h 90.0 r 2.0 (補足:このペタルはrareからで、ステータスはrareのものである。yin yangを装備している個数がペタルの軌道の数になり、さらに奇数個ならば軌道が反時計回りになる。
+powder h 90 r 4.0 movement speed +75% (補足:移動速度を上昇させることができる。rareからしかこのペタルはないので、このステータスはrareのものである。movement speedはrareから+75%,epicで100%,legendaryで150%,mythicで150%,ultraで175%,superで200%,uniqueで300%
+faster d 12 h 5 r 2.5 rad 0.5/s (補足:ペタルの軌道の速度を上げることが出来、スタック可能。radはcommonから0.5,unusual0.7,rare 0.9,epic 1.1,legendary 1.3,mythic 1.5,ultra 1.7,super 1.9,unique 2.1
+cactus d 7.0 h 15.0 r 1.0 extra health 30.0 (補足:装備すると体力が増え、スタックする。extra healthはレアリティごとに３倍されていく。
+jelly d 10.0 h 10.0 r 3.0 knockback 300 (補足:触れたモブをプレイヤーと反対方向に吹き飛ばす。knockbackはcommonから300,unusual 432,rare 675,epic 1100,legendary 2700,mythic 7500,ultra 19200,super 50700,unique 120000
+compass d 729.0 h 29160.0 r 2.5s + 3.0s (補足:このペタルはultraからあるので、ultraのステータスです。リロードが経過して３秒立つと、マップ内にsuperがいる場合はその方向を向いて指す。いなかったら３秒に一回まわる
+mjolnir lightning damage 328050.0 h 328050.0 r 8.0 (補足:このペタルはuniqueしか存在しないため、uniqueのステータスです。
+soil d 10.0 h 10.0 r 2.5s extra health 50.0 flower radius +10 (補足:このペタルを装備すると本体がflower radiusにより大きくなる。flower radiusの値は全レアリティで等しく、移動スピードが-8%、一つにつき下がる。これらの効果は複数つけると足し算されていく。また、extra healthはcactusの体力上昇などと重複可能で、レアリティが上がれば３倍増える
+plank d 18.0 h 15.0 r 2.5 (補足:このペタルは飛翔物に対してのみ本来の20倍のダメージを与える。当たり判定は他のペタルの２倍
+talisman d 14.0 h 15.0 r 2.5 flower evasion +3% (補足:ダメージを受けた時にflower evasionで確率でダメージを回避できるようになる。スタックし、効果は重複する。flower evasionはcommonから3.0%,unusual6.0%,rare9,0%,epic12.0%,legendary15.0%,mythic18.0%,ultra21.0%,super24.0%,unique27.0%となり、flower evasionは合計ではなく、例えばmythic talismanを５個装備した場合、1-(1^0.18)^5=0.629...で63%の確率で回避できる。ということ。
+amulet d 0.0 h 10.0 r 2.0 overheal conversion 5.0% (補足:最大hp以上の回復をシールドに変換するペタル。overheal conversionはレアリティが上がるごとに+5%され、uniqueでは45%
+salt d 10.0 h 10.0 r 2.5 damage reflection 30% (補足:damage reflectionは飛翔物含むダメージを受けた際にそのモブのダメージ分反射することができる。damage reflectionはcommonから30%,unusual40%,rare50%,epic60%,legendary70%,mythic80%.ultra90%,super100%,unique110%。スタックし、効果は重複する。
+dandelion d 24.0 h 24.0 r 1.0 duration 30.0s (補足:ヒットしたものの回復効果を20%減少させる。効果は重複し、上限100%で、つまり五回当てれば回復阻止可能。全レアリティでdurationと回復下げの30%は同じ。mythicは２粒、ultraからは3粒となる。dandelionはペタルの軌道より少し奥側に出る。
+basil d 1782.0 h 2430.0 r 2.5s heal bonus +45% (補足:このペタルはmythicからあり,このステータスはmythicのものである。heal bonusは回復バフで、回復量を上げれて、スタックでき、重複する。heal bonusはmythicで+45%,ultra50%,super55%,unique60%
+pincer d 15.0 h 15.0 r 2.5s poison 60.0/s (補足:このペタルはヒットしたモブに１秒間毒ダメージを与え、その間的モブのスピードを-50%させる。
+moon d 4.0 h 5000.0 r 100.0 (補足:直径が花の6倍で、プレイヤーから独立して動く。moonが出ている間、ペタルは花ではなくmoonの周囲を回り、moonからペタルが出る。moonは敵モブのターゲットを取らない。ペタル判定。cottonやlotus,sponge,pooなどの効果はmoonではなく花に適用される。
+mimic d 0 h 0 r 0 (補足:このペタルはmimicのレアリティに合わせて左隣のslotのペタルがコピーされる唯一無二の性能。重複不可のペタルをコピーしても、２個以上出てきたり効果が増えることはない。このペタルはレアリティでultra,super,uniqueしか存在しない。
+golden leaf d 16038.0 h 8748.0 r 2.5s petal reload -17.5% (補足:このペタルを装備しているとペタルのリロードを減らすことができ、スタックし、効果は乗算なので0になることはない。このペタルはultraからあるので、ステータスはultraのものである
+rose d 5.0 h 5.0 r 3.5s + 1.5s heal 7.5 (補足:healはレアリティ間で３倍である。セカンドリロードが終了したら自身に摂取し、回復する。
+shell d 5.0 h 25.0 r 3.5s + 1.0s shield 7.0 (補足：shieldはレアリティ感で３倍である。セカンドリロードが終了したら自信に摂取し、シールド回復する。シールドというのは体力と100%+20%のような２つ目の体力のようなもの。先にシールドが削れるが、シールドは１秒に0.75%下がる。
+lotus d 0 h 0 r 2.5 poison resistance 14.0/s (補足:poison resistanceはレアリティ間で３倍になり、毒ダメージを吸収する。毒以外は吸収しない。
+cotton d 0 h 2.0 r 1.5 (補足:lotusのダメージバージョン。受けたダメージを吸収する。だめーじはシールドより先に判定されるが、spongeのダメージ吸収のほうが先に計算される。
+rubber d 1.0 h 30.0 r 2.5 knockback 0.3 (補足:knockbackはレアリティ間で+0.3されていき、uniqueで2.7である。装備するとmobにあたった際の自身の吹き飛びが増加する。また、敵からのlightning damageを吸収する。
+nazar r 60.0 disable damage 3 (disable damageはダメージを無効化できる回数であり、全レアリティ共通で3回無効化すると壊れ再リロードに入る。リロード時間がレアリティで異なるタイプであり、commonで60s,unusual42s,rare29.4,epic20.6,legendary14.4,mythic10.1,ultra7.1,super4.9,unique3.5。
+leaf d 16.0 h 12.0 r 1.8s heal 1.0/s 
+yucca d 5.0 h 10.0 r 2.5 heal 2.0/s (補足:防御状態でのみ回復が行われる。
+starfish d 5.0 h 7.0 r 1.5 hel 2.3/s (補足:自身の体力が75%以下の時に回復する。
+dahlia d 5.0 h 5.0 r 1.5s + 1.5s heal 11.3 (補足:このペタルはunusualからあり、これはunusualのステータスである。また、全レアリティで３粒であり、healは３つの合計、ダメージは一粒分である。
+fang d 15.0 h 15.0 r 3.5 damage to heal 35.0% (補足:damage to healはこのペタルによって与えたダメージの35.0%を回復するということ。回復ペタルだが、モブに当てないと回復できない。damage to healの35.0%は全レアリティ共通
+totem d 30.0  h 30.0 r 2.5 heal 3.0/s (補足:このペタルはunusualからで、ステータスはunusualのもの。モブを一体倒すごとに10秒間回復効果を得るペタル。効果を積み重ねれる。４体倒せば４*3.0(例)みたいな　１０秒経ったやつから消えてく　この効果を発生させるには自身の攻撃/召喚物でモブを倒す必要がある。
+yggdrasil d 0 h 810.0 r 20.0s + 0.5s (補足:セカンドリロードが終わった時、近くにいる死んだ花を蘇生することができる。このペタルはlegendaryからあり、ステータスはlegendaryのもの。リロードがレアリティで変わるタイプで、legendaryは20.0+0.5,mythicで7.5+0.5,ultraで2.5+0.5,superで1.0+0.5,uniqueで0.5s+0.5s
+monstera d 0 h 6075.0 r 2.0s + 0.5s heal 121.5 /s (補足:セカンドリロードが終わった状態で攻撃状態or防御状態だと設置でき、複数個置いて周りの近くのプレイヤー含め回復可能(当たり判定の10倍のエリア)。設置したものは7秒後に消える。
+peas d 15.0 h 5.0 r 1.5s + 0.5s (補足:発射物系ペタル。このペタルは全レアリティで4粒あり、ダメージは一粒分の表記。セカンドリロードが終了して、攻撃状態か防御状態になると発射され、４方向に十字で一粒一粒が同時に飛んでいく。
+grapes d 3.0 h 5.0 r 1.5s + 0.5s poison 35.7/s (補足:発射物系ペタル。このペタルは全レアリティで4粒あり、ダメージは一粒分の表記。セカンドリロードが終了して、攻撃状態か防御状態になると発射され、４方向に十字で一粒一粒が同時に飛んでいく。また、毒ダメージは0.8秒持続
+carrot d 20.0 h 20.0 r 1.0s + 0.5s (補足:発射物系ペタル。セカンドリロードが終了して、攻撃状態か防御状態になると発射される。このペタルは壁にあたったりしても反射して飛び回る。モブもcarrotのｈｐが0にならなければ同様。５秒で消える。
+missile d 105.0 h 6.0 r 1.5s + 0.5s (補足:発射物系ペタル。セカンドリロードが終了して、攻撃状態か防御状態になると発射される。このペタルはunusualからあり、ステータスはunusualのもの。
+mecha missile 未定　本来はmecha antennaeと装備することでホーミングできるペタルだが、属性としてホーミングが可能になるのでなにか違うシステムにしたい。
+cutter flower body damage 27.0 (補足:flower body damageはレアリティ間で3倍、スタックしない。一つしか装備できず、装備中は花がcutterを身にまとい、軌道には出ない。
+air flower radius 8.0 (補足:flower radiusは花が大きくなり、スタック可能。flower radiusはレアリティ間で２倍。
+disc reduce damage 9.0% (補足:reduce damageは接触ダメージのみを減らし、発射物に効果はない。reduce damageはcommonから9.0%,unusual17.2,rare24.6,epic31.4,legendary37.6,mythic43.2,ultra48.3,super53.0,unique57.2%。装備中は花がdiscを身にまとい、軌道には出ない。
+root flower armor 2.5 r 5.0 (補足:flower armorは自身にアーマーを付与でき、１秒ごとにスタック数が増加し、その分のarmorを取得する。ダメージを受けると1スタック消費する。ダメージ軽減効果はrootが先で、discが後
+shovel r 15.0s L 2.0s (補足セカンドリロード終了後に防御状態になると２秒間潜れることができ、潜っている間はモブが反応しなくなるが、ペタルも使えない。移動は可能。レアリティによってリロードが変わるタイプで、commonから15.0s+2.0s,unusual13.4+2.0,rare11.8+2.0,epic10.1+2.0,legendary 8.5+2.0,mythic6.9+2.0,ultra5.2+2.0,super3.6+2.0,unique2.0+2.0
+sponge r 2.5 period 6.0s (補足:このペタルはunusualからあり、このステータスはunusualのもの。periodは受けたダメージを秒数で分散して受けることができる。受けたダメージなので、cottonを装備している場合はダメージはまずcottonに吸収される。また、spongeで分散されて受けるダメージはcottonで吸収することができる。当たり判定はなく、壊れない。自分でしまうと壊れる判定になる。壊れるとダメージを一気に受ける。periodはunusualから6.0s,rare9.0,eipc12.0,legendary15.0,mythic18.0,ultra21.0,super24.0,unique27.0
+relic flower health buff 20.0% (補足:このペタルはunusualからあり、ステータスはunusualのもの。スタックしない。一つしか装備できない。装備者の体力を元の値に応じて増加させる。cactusやsoilなどの固定値増加の値も反映される。また、装備したプレイヤー同士で、受けたダメージを共有する。近くにいる場合。　また、装備するとややオレンジ色になり、誰と共有できるのかがわかる。また、これを付けたままant eggを使うと、そのantたちはダメージを共有し合う。軌道には出ない装備タイプ
+antennae vision 25.0% (補足:このペタルはrareからあり、ステータスはrareのものである。visionは視野拡張で、スタックしない。rareから25%,epic33.3,legendary42.9,mythic100.0,ultra185.7,super400.0,unique900.0%。軌道には出ない。装備すると花がantennaeを身にまとう装備タイプ
+bandage 性能未定　本家は不死身化だがあまりにも強すぎて与えたダメージがドロップに関係なくなってしまい産廃と化した
+third eye range 50.0 (補足:このペタルはlegendaryからなので、ステータスはlegendaryのもの。装備すると花がthird eyeを身につける装備タイプで軌道には出ない。rangeは攻撃状態での軌道の広さを広げる。rangeはlegendaryから50.0,mythic90.0,ultra180.0,super280.0,unique340.0
+corruption (補足:装備するとgambler(corruptionをドロップするモブ)の見た目になり、一度装備するとリスポーンするまではずせず、死亡すると消滅する使い切りタイプ。superからしかない。装着した状態でbeetle eggを使用するとhel beetleがスポーンする。
+ankh h 10.0 r 256.0s + 0.5s (補足:セカンドリロードが終わると攻撃状態もしくは防御状態でその場に設置することが出来、ankhを外したり壊されるとその設置した場所に戻るportalで別マップに移動するとankhは自然消滅する。レアリティによってリロードが変わるタイプで、commonでは256.0s+0.5s,unusual128+0.5,rare64.0+0.5,epic32.0+0.5,legendary16.0+0.5,mythic8.0+0.5,ultra4.0+0.5,super2.0+0.5,unique1.0+0.5
+web d 15.0 h 15.0 r 3.0s + 0.5s web radius 60.0 (補足:このペタルはunusualからなので、ステータスはunusualのもの。セカンドリロードが終わって攻撃状態もしくは防御状態でwebを設置でき、10秒後に消える。webの大きさはレアリティによって代わり、レアリティが高いほど静止能力が高い。触れたモブを鈍足させる。効果の詳細は後で
+pollen d 57.0 h 15.0 r 1.0s + 0.5s (補足:セカンドリロードが終わると攻撃状態または防御状態で設置される。unusualからあるので、このステータスはunusualのもの。unusualは一粒、rareは２粒、epic~uniqueは3粒。設置後は8秒で消え、リロードが終われば複数個出すこともできる。このペタルはunusualからあるので、このステータスはunusualのものである。
+honey h 450.0 r 2.0s + 0.5s (補足:セカンドリロードが終わると攻撃状態もしくは防御状態で設置できる。設置されたものは、敵モブのターゲットを取ることができる。設置されたものが壊されるまで再リロードに入らない。１ペタルにつき一個しか設置できないということ。このペタルはrareからあるので、このステータスはrareのものである。
+uranium h 675.0 r 2.5s + 1.5s poison 450.0/s (補足:pollenのように設置ができるペタル。与える毒ダメージを自身も食らう。が、毒ダメージなので複数つけてもダメージが増えることはない。装備することは可能。セカンドリロードが終わると攻撃状態もしくは防御状態で設置できる。設置されたものは5秒で消える。範囲はペタルの当たり判定の20倍。このペタルはrareからあるので、このステータスはrareのものである。
+wax h 9000.0 r 15.0 wax radius 90.0 (補足:このステータスはrareからあるので、このステータスはrareのものである。また、wax radiusはrareで90.0,レアリティが上がるごとに30.0プラスされていき,uniqueでは270.0である。一つしか装備できない
+square r 1.0 summon common square (補足:このペタルは同レアリティのsquareを一つ召喚する。召喚ペタル。
+ant egg r 10.0  summon common soldier ant x4 (補足:このペタルは召喚ペタル。reloadはcommonから10.0,unusual30.0,rare25.0,epic20.0,legendary5.0,mythic20.0,ultra7.5,super1.0,unique30.0で、召喚するレアリティはcommonからcommon,unusualからunusual、rareからrare,epicからepic,legendaryからepic,mythicからlegendary,ultraからmythic,superからmythic、uniqueからultraが、全レアリティでリロードが終わると４匹soldier antが召喚される。
+beetle egg r 5.0 summon common beetle x1 (補足:このペタルは召喚ペタル。reloadはcommonから5.0,unusual15.0,rare12.5,epic10.0,legendary2.5,mythic10.0,ultra3.25,super0.5,unique15.0で、召喚するレアリティはcommonからcommon,unusualからunusual、rareからrare,epicからepic,legendaryからepic,mythicからlegendary,ultraからmythic,superからmythic、uniqueからultraが、全レアリティでリロードが終わると1匹beetleが召喚される。
+magic egg 実装予定
+magic stick 
+stick r 0.5s + 10.0 s summon rare sandstorm (補足:このペタルは召喚ペタル。epicから存在する。reloadはepicから0.5+25,legendary0.5+5.0,mythic0.5+15.0,ultra0.5+12.0,super0.5+0.1,unique0.5+20,で、召喚するレアリティはepicからrare,legendaryからepic,mythicからlegendary,ultraからmythic,superからmythic、uniqueからultraが、全レアリティでリロードが終わるとsandstormが1匹召喚される。また、最大一つのペタルから2匹召喚される。セカンドリロードが経過する度に。また、召喚されたsandstormはセカンドリロードの３倍と同じ時間が経過しても生きているときは勝手にデスポーンし、再召喚される。
+pharaoh's crown r 1.0s (補足:mythic mummy beetleを自身の周りに召喚する。装備すると自身の付近から一匹づつ地中から出てくる。shovelから出る時のモーションと同じ。その後すぐに別の個体が出てと繰り返す。beetleの体力ではなく(スポーンの時点で0hp)富士見時間の間だけ活動する。このペタルはuniqueのみ存在する。
+splitter alter ego 1 (補足:このペタルはsuperからあり、alter egoはsuperで1,uniqueで3。自身の分身を召喚する。召喚された分身は動かず、そのスロットを入れ替える(rキー)ことで分身を操作に移すことができる。裏のスロットが分身の回すペタルになる。距離が離れすぎると吸引力が発揮し、近づけようとする。運営配布のみのペタル。
+orb h 25.0 r 2.5s + 1.5s mana 8.3 (補足:装備すると、manaを貯めることができる。orbを装備した状態でモブを倒すと、対応するmagic petalがある場合、それをドロップし、なければ普通のドロップになる。ただし、magic petalがドロップする場合、orbのレアリティと同じレアリティまでしかドロップにならない。また、レアリティ毎のマナ回復量の比は２倍。
+magic leaf 
+magic bubble r 2.0s + 0.7s mana cost 5.0 (補足:リロードを始めるのにマナを消費しなければならない。普通のbubbleとは違い、的にあたっても壊れることがない。また、防御状態で破裂させた時にプレイヤーの向いている方向に進むようになっている。reloadはcommonで2.0+0.7,unusualで1.8+0.6,rareで1.5+0.5,epicで1.2+0.4,legendaryで1.0+0.3,mythicで0.8+0.2,ultraで0.5+0.1,superで0.2+0.1,uniqueで0+0.01
+magic compass (zorrのcompass並間)　実装予定
+magic rubber 実装予定
+magic antennae(zorrの)　実装予定
+magic chromosome 実装予定
+magic cactus d 7.0 h 15.0 r 1.0 extra mana 115.5 (補足:体力ではなくマナの最大値を増やす事ができる。マナ増加のレアリティ毎の比は２倍。uniqueでは29568.0ということ。
+magic dice 実装予定
+opal 実装予定
+magic opal 実装予定
+relativity 実装予定
+magic relativity 実装予定
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

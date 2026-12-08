@@ -1,0 +1,143 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@keyframes sprout {
+0% {
+opacity: 0;
+/* 傾いた軸に沿って下から出る(左文字は右下から、右文字は左下から) */
+transform: rotate(var(--tilt, 0deg)) translateY(120%);
+}
+30% {
+opacity: 1;
+}
+70% {
+opacity: 1;
+/* 上昇しながら滑らかに垂直へ(まだ少し傾き残り) */
+transform: rotate(calc(var(--tilt, 0deg) * 0.22)) translateY(-5%);
+}
+100% {
+opacity: 1;
+transform: rotate(0deg) translateY(0); /* 最終は完全垂直 */
+}
+}
+
+.animate-sprout {
+display: inline-block;
+transform-origin: bottom center; /* 根元(地面)を軸に回転 */
+animation: sprout 0.9s cubic-bezier(0.3, 0.9, 0.3, 1.05) both;
+will-change: transform, opacity;
+}
+
+/* フェードイン用 */
+@keyframes fade-in {
+from { opacity: 0; transform: translateY(10px); }
+to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+opacity: 0;
+animation: fade-in 1s ease-out forwards;
+}
+
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --font-sans: var(--app-font-sans);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+}
+
+:root {
+  --background: 120 40% 12%;
+  --foreground: 60 10% 95%;
+  --border: 120 20% 25%;
+  --input: 120 20% 25%;
+  --ring: 120 60% 45%;
+  --card: 120 30% 16%;
+  --card-foreground: 60 10% 95%;
+  --popover: 120 30% 14%;
+  --popover-foreground: 60 10% 95%;
+  --primary: 120 55% 40%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 120 25% 22%;
+  --secondary-foreground: 60 10% 90%;
+  --muted: 120 20% 20%;
+  --muted-foreground: 120 10% 60%;
+  --accent: 48 90% 55%;
+  --accent-foreground: 0 0% 10%;
+  --destructive: 0 70% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --app-font-sans: 'Segoe UI', system-ui, sans-serif;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: var(--app-font-sans);
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+canvas:focus {
+  outline: none;
+}
+
+.touch-none {
+  touch-action: none;
+}
+
+@keyframes black-curtain-out {
+from { opacity: 1; }
+to { opacity: 0; }
+}
+@keyframes slideInFromBottom {
+from {
+opacity: 0;
+transform: translateY(100%);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+@keyframes slideOutToBottom {
+from {
+opacity: 1;
+transform: translateY(0);
+}
+to {
+opacity: 0;
+transform: translateY(100%);
+}
+}

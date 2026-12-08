@@ -1,0 +1,6022 @@
+{
+  "rarityOrder": [
+    "common",
+    "unusual",
+    "rare",
+    "epic",
+    "legendary",
+    "mythic",
+    "ultra",
+    "super",
+    "unique"
+  ],
+  "rarityScalingRule": "ほとんどの数値ステータス(damage, health等)は、レアリティが1段階上がるごとに×3倍になる。例外は個別に特殊ステータスのnotesに記載。reload(リロード時間)は基本的にレアリティで変化しないが、一部のペタル(shovel, nazar, poo, ankh等の設置・特殊型)はレアリティごとに独自の短縮テーブルを持つ",
+  "dataSource": "florr.io本家Wiki(newflorrio.wiki.fc2.com および official-florrio.fandom.com)を参照し、ユーザーが手動で収集・整理したデータ",
+  "petals": {
+    "basic": {
+      "baseRarity": "common",
+      "damage": 10.0,
+      "health": 10.0,
+      "reload": 2.5,
+      "notes": "",
+      "statsByRarity": {
+        "common": {
+          "damage": 10.0,
+          "health": 10.0,
+          "reload": 2.5
+        },
+        "unusual": {
+          "damage": 30.0,
+          "health": 30.0,
+          "reload": 2.5
+        },
+        "rare": {
+          "damage": 90.0,
+          "health": 90.0,
+          "reload": 2.5
+        },
+        "epic": {
+          "damage": 270.0,
+          "health": 270.0,
+          "reload": 2.5
+        },
+        "legendary": {
+          "damage": 810.0,
+          "health": 810.0,
+          "reload": 2.5
+        },
+        "mythic": {
+          "damage": 2430.0,
+          "health": 2430.0,
+          "reload": 2.5
+        },
+        "ultra": {
+          "damage": 7290.0,
+          "health": 7290.0,
+          "reload": 2.5
+        },
+        "super": {
+          "damage": 21870.0,
+          "health": 21870.0,
+          "reload": 2.5
+        },
+        "unique": {
+          "damage": 65610.0,
+          "health": 65610.0,
+          "reload": 2.5
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "light": {
+      "baseRarity": "common",
+      "damage": 13.0,
+      "health": 5.0,
+      "reload": 0.8,
+      "notes": "Common1粒、Unusualから2粒、Epicから3粒、Mythicから5粒(値は粒あたり)",
+      "statsByRarity": {
+        "common": {
+          "damage": 13.0,
+          "health": 5.0,
+          "reload": 0.8
+        },
+        "unusual": {
+          "damage": 39.0,
+          "health": 15.0,
+          "reload": 0.8
+        },
+        "rare": {
+          "damage": 117.0,
+          "health": 45.0,
+          "reload": 0.8
+        },
+        "epic": {
+          "damage": 351.0,
+          "health": 135.0,
+          "reload": 0.8
+        },
+        "legendary": {
+          "damage": 1053.0,
+          "health": 405.0,
+          "reload": 0.8
+        },
+        "mythic": {
+          "damage": 3159.0,
+          "health": 1215.0,
+          "reload": 0.8
+        },
+        "ultra": {
+          "damage": 9477.0,
+          "health": 3645.0,
+          "reload": 0.8
+        },
+        "super": {
+          "damage": 28431.0,
+          "health": 10935.0,
+          "reload": 0.8
+        },
+        "unique": {
+          "damage": 85293.0,
+          "health": 32805.0,
+          "reload": 0.8
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "rock": {
+      "baseRarity": "common",
+      "damage": 22.0,
+      "health": 30.0,
+      "reload": 3.0,
+      "notes": "",
+      "statsByRarity": {
+        "common": {
+          "damage": 22.0,
+          "health": 30.0,
+          "reload": 3.0
+        },
+        "unusual": {
+          "damage": 66.0,
+          "health": 90.0,
+          "reload": 3.0
+        },
+        "rare": {
+          "damage": 198.0,
+          "health": 270.0,
+          "reload": 3.0
+        },
+        "epic": {
+          "damage": 594.0,
+          "health": 810.0,
+          "reload": 3.0
+        },
+        "legendary": {
+          "damage": 1782.0,
+          "health": 2430.0,
+          "reload": 3.0
+        },
+        "mythic": {
+          "damage": 5346.0,
+          "health": 7290.0,
+          "reload": 3.0
+        },
+        "ultra": {
+          "damage": 16038.0,
+          "health": 21870.0,
+          "reload": 3.0
+        },
+        "super": {
+          "damage": 48114.0,
+          "health": 65610.0,
+          "reload": 3.0
+        },
+        "unique": {
+          "damage": 144342.0,
+          "health": 196830.0,
+          "reload": 3.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "stinger": {
+      "baseRarity": "common",
+      "damage": 100.0,
+      "health": 1.0,
+      "reload": 10.0,
+      "notes": "Common1粒、Mythicから3粒、Ultraから5粒(値は粒あたり)",
+      "statsByRarity": {
+        "common": {
+          "damage": 100.0,
+          "health": 1.0,
+          "reload": 10.0
+        },
+        "unusual": {
+          "damage": 300.0,
+          "health": 3.0,
+          "reload": 10.0
+        },
+        "rare": {
+          "damage": 900.0,
+          "health": 9.0,
+          "reload": 10.0
+        },
+        "epic": {
+          "damage": 2700.0,
+          "health": 27.0,
+          "reload": 10.0
+        },
+        "legendary": {
+          "damage": 8100.0,
+          "health": 81.0,
+          "reload": 10.0
+        },
+        "mythic": {
+          "damage": 24300.0,
+          "health": 243.0,
+          "reload": 10.0
+        },
+        "ultra": {
+          "damage": 72900.0,
+          "health": 729.0,
+          "reload": 10.0
+        },
+        "super": {
+          "damage": 218700.0,
+          "health": 2187.0,
+          "reload": 10.0
+        },
+        "unique": {
+          "damage": 656100.0,
+          "health": 6561.0,
+          "reload": 10.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "wing": {
+      "baseRarity": "common",
+      "damage": 20.0,
+      "health": 10.0,
+      "reload": 3.0,
+      "notes": "",
+      "statsByRarity": {
+        "common": {
+          "damage": 20.0,
+          "health": 10.0,
+          "reload": 3.0
+        },
+        "unusual": {
+          "damage": 60.0,
+          "health": 30.0,
+          "reload": 3.0
+        },
+        "rare": {
+          "damage": 180.0,
+          "health": 90.0,
+          "reload": 3.0
+        },
+        "epic": {
+          "damage": 540.0,
+          "health": 270.0,
+          "reload": 3.0
+        },
+        "legendary": {
+          "damage": 1620.0,
+          "health": 810.0,
+          "reload": 3.0
+        },
+        "mythic": {
+          "damage": 4860.0,
+          "health": 2430.0,
+          "reload": 3.0
+        },
+        "ultra": {
+          "damage": 14580.0,
+          "health": 7290.0,
+          "reload": 3.0
+        },
+        "super": {
+          "damage": 43740.0,
+          "health": 21870.0,
+          "reload": 3.0
+        },
+        "unique": {
+          "damage": 131220.0,
+          "health": 65610.0,
+          "reload": 3.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "sand": {
+      "baseRarity": "common",
+      "damage": 5.0,
+      "health": 1.3,
+      "reload": 1.5,
+      "notes": "全レアリティ4粒構成、実ダメージは4倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 5.0,
+          "health": 1.3,
+          "reload": 1.5
+        },
+        "unusual": {
+          "damage": 15.0,
+          "health": 3.9,
+          "reload": 1.5
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 11.7,
+          "reload": 1.5
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 35.1,
+          "reload": 1.5
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 105.3,
+          "reload": 1.5
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 315.9,
+          "reload": 1.5
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 947.7,
+          "reload": 1.5
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 2843.1,
+          "reload": 1.5
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 8529.3,
+          "reload": 1.5
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "rice": {
+      "baseRarity": "common",
+      "damage": 4.0,
+      "health": 1.0,
+      "reload": 0.1,
+      "notes": "",
+      "statsByRarity": {
+        "common": {
+          "damage": 4.0,
+          "health": 1.0,
+          "reload": 0.1
+        },
+        "unusual": {
+          "damage": 12.0,
+          "health": 3.0,
+          "reload": 0.1
+        },
+        "rare": {
+          "damage": 36.0,
+          "health": 9.0,
+          "reload": 0.1
+        },
+        "epic": {
+          "damage": 108.0,
+          "health": 27.0,
+          "reload": 0.1
+        },
+        "legendary": {
+          "damage": 324.0,
+          "health": 81.0,
+          "reload": 0.1
+        },
+        "mythic": {
+          "damage": 972.0,
+          "health": 243.0,
+          "reload": 0.1
+        },
+        "ultra": {
+          "damage": 2916.0,
+          "health": 729.0,
+          "reload": 0.1
+        },
+        "super": {
+          "damage": 8748.0,
+          "health": 2187.0,
+          "reload": 0.1
+        },
+        "unique": {
+          "damage": 26244.0,
+          "health": 6561.0,
+          "reload": 0.1
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "corn": {
+      "baseRarity": "common",
+      "damage": 8.0,
+      "health": 200.0,
+      "reload": 7.0,
+      "notes": "",
+      "statsByRarity": {
+        "common": {
+          "damage": 8.0,
+          "health": 200.0,
+          "reload": 7.0
+        },
+        "unusual": {
+          "damage": 24.0,
+          "health": 600.0,
+          "reload": 7.0
+        },
+        "rare": {
+          "damage": 72.0,
+          "health": 1800.0,
+          "reload": 7.0
+        },
+        "epic": {
+          "damage": 216.0,
+          "health": 5400.0,
+          "reload": 7.0
+        },
+        "legendary": {
+          "damage": 648.0,
+          "health": 16200.0,
+          "reload": 7.0
+        },
+        "mythic": {
+          "damage": 1944.0,
+          "health": 48600.0,
+          "reload": 7.0
+        },
+        "ultra": {
+          "damage": 5832.0,
+          "health": 145800.0,
+          "reload": 7.0
+        },
+        "super": {
+          "damage": 17496.0,
+          "health": 437400.0,
+          "reload": 7.0
+        },
+        "unique": {
+          "damage": 52488.0,
+          "health": 1312200.0,
+          "reload": 7.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "coin": {
+      "baseRarity": "common",
+      "damage": 15.0,
+      "health": 10.0,
+      "reload": 2.5,
+      "notes": "",
+      "statsByRarity": {
+        "common": {
+          "damage": 15.0,
+          "health": 10.0,
+          "reload": 2.5
+        },
+        "unusual": {
+          "damage": 45.0,
+          "health": 30.0,
+          "reload": 2.5
+        },
+        "rare": {
+          "damage": 135.0,
+          "health": 90.0,
+          "reload": 2.5
+        },
+        "epic": {
+          "damage": 405.0,
+          "health": 270.0,
+          "reload": 2.5
+        },
+        "legendary": {
+          "damage": 1215.0,
+          "health": 810.0,
+          "reload": 2.5
+        },
+        "mythic": {
+          "damage": 3645.0,
+          "health": 2430.0,
+          "reload": 2.5
+        },
+        "ultra": {
+          "damage": 10935.0,
+          "health": 7290.0,
+          "reload": 2.5
+        },
+        "super": {
+          "damage": 32805.0,
+          "health": 21870.0,
+          "reload": 2.5
+        },
+        "unique": {
+          "damage": 98415.0,
+          "health": 65610.0,
+          "reload": 2.5
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "fragment": {
+      "baseRarity": "common",
+      "damage": 1.0,
+      "health": 1.0,
+      "reload": 10.0,
+      "notes": "Common~Mythic1粒、Ultra2粒、Superから3粒",
+      "statsByRarity": {
+        "common": {
+          "damage": 1.0,
+          "health": 1.0,
+          "reload": 10.0
+        },
+        "unusual": {
+          "damage": 3.0,
+          "health": 3.0,
+          "reload": 10.0
+        },
+        "rare": {
+          "damage": 9.0,
+          "health": 9.0,
+          "reload": 10.0
+        },
+        "epic": {
+          "damage": 27.0,
+          "health": 27.0,
+          "reload": 10.0
+        },
+        "legendary": {
+          "damage": 81.0,
+          "health": 81.0,
+          "reload": 10.0
+        },
+        "mythic": {
+          "damage": 243.0,
+          "health": 243.0,
+          "reload": 10.0
+        },
+        "ultra": {
+          "damage": 729.0,
+          "health": 729.0,
+          "reload": 10.0
+        },
+        "super": {
+          "damage": 2187.0,
+          "health": 2187.0,
+          "reload": 10.0
+        },
+        "unique": {
+          "damage": 6561.0,
+          "health": 6561.0,
+          "reload": 10.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "sawblade": {
+      "baseRarity": "mythic",
+      "damage": 9720.0,
+      "health": 6075.0,
+      "reload": 2.5,
+      "notes": "Mythicからのみ存在",
+      "statsByRarity": {
+        "mythic": {
+          "damage": 9720.0,
+          "health": 6075.0,
+          "reload": 2.5
+        },
+        "ultra": {
+          "damage": 29160.0,
+          "health": 18225.0,
+          "reload": 2.5
+        },
+        "super": {
+          "damage": 87480.0,
+          "health": 54675.0,
+          "reload": 2.5
+        },
+        "unique": {
+          "damage": 262440.0,
+          "health": 164025.0,
+          "reload": 2.5
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "orange": {
+      "baseRarity": "common",
+      "damage": 24.0,
+      "health": 20.0,
+      "reload": 1.5,
+      "notes": "全レアリティ3粒構成",
+      "statsByRarity": {
+        "common": {
+          "damage": 24.0,
+          "health": 20.0,
+          "reload": 1.5
+        },
+        "unusual": {
+          "damage": 72.0,
+          "health": 60.0,
+          "reload": 1.5
+        },
+        "rare": {
+          "damage": 216.0,
+          "health": 180.0,
+          "reload": 1.5
+        },
+        "epic": {
+          "damage": 648.0,
+          "health": 540.0,
+          "reload": 1.5
+        },
+        "legendary": {
+          "damage": 1944.0,
+          "health": 1620.0,
+          "reload": 1.5
+        },
+        "mythic": {
+          "damage": 5832.0,
+          "health": 4860.0,
+          "reload": 1.5
+        },
+        "ultra": {
+          "damage": 17496.0,
+          "health": 14580.0,
+          "reload": 1.5
+        },
+        "super": {
+          "damage": 52488.0,
+          "health": 43740.0,
+          "reload": 1.5
+        },
+        "unique": {
+          "damage": 157464.0,
+          "health": 131220.0,
+          "reload": 1.5
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "heavy": {
+      "baseRarity": "rare",
+      "damage": 117.0,
+      "health": 1350.0,
+      "reload": 10.0,
+      "notes": "Rareからのみ存在",
+      "statsByRarity": {
+        "rare": {
+          "damage": 117.0,
+          "health": 1350.0,
+          "reload": 10.0
+        },
+        "epic": {
+          "damage": 351.0,
+          "health": 4050.0,
+          "reload": 10.0
+        },
+        "legendary": {
+          "damage": 1053.0,
+          "health": 12150.0,
+          "reload": 10.0
+        },
+        "mythic": {
+          "damage": 3159.0,
+          "health": 36450.0,
+          "reload": 10.0
+        },
+        "ultra": {
+          "damage": 9477.0,
+          "health": 109350.0,
+          "reload": 10.0
+        },
+        "super": {
+          "damage": 28431.0,
+          "health": 328050.0,
+          "reload": 10.0
+        },
+        "unique": {
+          "damage": 85293.0,
+          "health": 984150.0,
+          "reload": 10.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "card": {
+      "baseRarity": "rare",
+      "damage": 115.0,
+      "health": 220.0,
+      "reload": 2.5,
+      "notes": "Rareからのみ存在",
+      "statsByRarity": {
+        "rare": {
+          "damage": 115.0,
+          "health": 220.0,
+          "reload": 2.5
+        },
+        "epic": {
+          "damage": 345.0,
+          "health": 660.0,
+          "reload": 2.5
+        },
+        "legendary": {
+          "damage": 1035.0,
+          "health": 1980.0,
+          "reload": 2.5
+        },
+        "mythic": {
+          "damage": 3105.0,
+          "health": 5940.0,
+          "reload": 2.5
+        },
+        "ultra": {
+          "damage": 9315.0,
+          "health": 17820.0,
+          "reload": 2.5
+        },
+        "super": {
+          "damage": 27945.0,
+          "health": 53460.0,
+          "reload": 2.5
+        },
+        "unique": {
+          "damage": 83835.0,
+          "health": 160380.0,
+          "reload": 2.5
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "claw": {
+      "baseRarity": "common",
+      "damage": 5.0,
+      "health": 10.0,
+      "reload": 3.5,
+      "specialStats": {
+        "extraDamage": 100.0
+      },
+      "notes": "敵HP80%以上時のみextraDamage発動。extraDamageのレアリティ倍率はdamageと同じ3倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 5.0,
+          "health": 10.0,
+          "reload": 3.5,
+          "specialStats": {
+            "extraDamage": 100.0
+          }
+        },
+        "unusual": {
+          "damage": 15.0,
+          "health": 30.0,
+          "reload": 3.5,
+          "specialStats": {
+            "extraDamage": 300.0
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 90.0,
+          "reload": 3.5,
+          "specialStats": {
+            "extraDamage": 900.0
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 270.0,
+          "reload": 3.5,
+          "specialStats": {
+            "extraDamage": 2700.0
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 810.0,
+          "reload": 3.5,
+          "specialStats": {
+            "extraDamage": 8100.0
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 2430.0,
+          "reload": 3.5,
+          "specialStats": {
+            "extraDamage": 24300.0
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 7290.0,
+          "reload": 3.5,
+          "specialStats": {
+            "extraDamage": 72900.0
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 21870.0,
+          "reload": 3.5,
+          "specialStats": {
+            "extraDamage": 218700.0
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 65610.0,
+          "reload": 3.5,
+          "specialStats": {
+            "extraDamage": 656100.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "bone": {
+      "baseRarity": "common",
+      "damage": 14.0,
+      "health": 10.0,
+      "reload": 2.5,
+      "specialStats": {
+        "armor": 10.0
+      },
+      "notes": "armorのレアリティ倍率はdamageと同じ3倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 14.0,
+          "health": 10.0,
+          "reload": 2.5,
+          "specialStats": {
+            "armor": 10.0
+          }
+        },
+        "unusual": {
+          "damage": 42.0,
+          "health": 30.0,
+          "reload": 2.5,
+          "specialStats": {
+            "armor": 30.0
+          }
+        },
+        "rare": {
+          "damage": 126.0,
+          "health": 90.0,
+          "reload": 2.5,
+          "specialStats": {
+            "armor": 90.0
+          }
+        },
+        "epic": {
+          "damage": 378.0,
+          "health": 270.0,
+          "reload": 2.5,
+          "specialStats": {
+            "armor": 270.0
+          }
+        },
+        "legendary": {
+          "damage": 1134.0,
+          "health": 810.0,
+          "reload": 2.5,
+          "specialStats": {
+            "armor": 810.0
+          }
+        },
+        "mythic": {
+          "damage": 3402.0,
+          "health": 2430.0,
+          "reload": 2.5,
+          "specialStats": {
+            "armor": 2430.0
+          }
+        },
+        "ultra": {
+          "damage": 10206.0,
+          "health": 7290.0,
+          "reload": 2.5,
+          "specialStats": {
+            "armor": 7290.0
+          }
+        },
+        "super": {
+          "damage": 30618.0,
+          "health": 21870.0,
+          "reload": 2.5,
+          "specialStats": {
+            "armor": 21870.0
+          }
+        },
+        "unique": {
+          "damage": 91854.0,
+          "health": 65610.0,
+          "reload": 2.5,
+          "specialStats": {
+            "armor": 65610.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "tomato": {
+      "baseRarity": "common",
+      "damage": "5.0~70.0",
+      "health": 10.0,
+      "reload": "2.5s + 1.0s",
+      "notes": "セカンドリロード1秒の間に徐々にサイズ・攻撃力が最大まで増加する",
+      "statsByRarity": {
+        "common": {
+          "health": 10.0
+        },
+        "unusual": {
+          "health": 30.0
+        },
+        "rare": {
+          "health": 90.0
+        },
+        "epic": {
+          "health": 270.0
+        },
+        "legendary": {
+          "health": 810.0
+        },
+        "mythic": {
+          "health": 2430.0
+        },
+        "ultra": {
+          "health": 7290.0
+        },
+        "super": {
+          "health": 21870.0
+        },
+        "unique": {
+          "health": 65610.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "blood_stinger": {
+      "baseRarity": "common",
+      "damage": 100.0,
+      "health": 2.0,
+      "reload": 5.0,
+      "specialStats": {
+        "selfDamage": 5.0
+      },
+      "notes": "Common1粒、Mythicから3粒、Ultraから5粒。selfDamageのレアリティ倍率はdamageと同じ3倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 100.0,
+          "health": 2.0,
+          "reload": 5.0,
+          "specialStats": {
+            "selfDamage": 5.0
+          }
+        },
+        "unusual": {
+          "damage": 300.0,
+          "health": 6.0,
+          "reload": 5.0,
+          "specialStats": {
+            "selfDamage": 15.0
+          }
+        },
+        "rare": {
+          "damage": 900.0,
+          "health": 18.0,
+          "reload": 5.0,
+          "specialStats": {
+            "selfDamage": 45.0
+          }
+        },
+        "epic": {
+          "damage": 2700.0,
+          "health": 54.0,
+          "reload": 5.0,
+          "specialStats": {
+            "selfDamage": 135.0
+          }
+        },
+        "legendary": {
+          "damage": 8100.0,
+          "health": 162.0,
+          "reload": 5.0,
+          "specialStats": {
+            "selfDamage": 405.0
+          }
+        },
+        "mythic": {
+          "damage": 24300.0,
+          "health": 486.0,
+          "reload": 5.0,
+          "specialStats": {
+            "selfDamage": 1215.0
+          }
+        },
+        "ultra": {
+          "damage": 72900.0,
+          "health": 1458.0,
+          "reload": 5.0,
+          "specialStats": {
+            "selfDamage": 3645.0
+          }
+        },
+        "super": {
+          "damage": 218700.0,
+          "health": 4374.0,
+          "reload": 5.0,
+          "specialStats": {
+            "selfDamage": 10935.0
+          }
+        },
+        "unique": {
+          "damage": 656100.0,
+          "health": 13122.0,
+          "reload": 5.0,
+          "specialStats": {
+            "selfDamage": 32805.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "bur": {
+      "baseRarity": "common",
+      "damage": 5.0,
+      "health": 5.0,
+      "reload": 2.0,
+      "specialStats": {
+        "armorDebuff": 1.5
+      },
+      "notes": "ヒット相手のarmorを3秒間低下。多段ヒットしても最大1個分のみ、蓄積なし。armorDebuffのレアリティ倍率は3倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 5.0,
+          "health": 5.0,
+          "reload": 2.0,
+          "specialStats": {
+            "armorDebuff": 1.5
+          }
+        },
+        "unusual": {
+          "damage": 15.0,
+          "health": 15.0,
+          "reload": 2.0,
+          "specialStats": {
+            "armorDebuff": 4.5
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 45.0,
+          "reload": 2.0,
+          "specialStats": {
+            "armorDebuff": 13.5
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 135.0,
+          "reload": 2.0,
+          "specialStats": {
+            "armorDebuff": 40.5
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 405.0,
+          "reload": 2.0,
+          "specialStats": {
+            "armorDebuff": 121.5
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 1215.0,
+          "reload": 2.0,
+          "specialStats": {
+            "armorDebuff": 364.5
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 3645.0,
+          "reload": 2.0,
+          "specialStats": {
+            "armorDebuff": 1093.5
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 10935.0,
+          "reload": 2.0,
+          "specialStats": {
+            "armorDebuff": 3280.5
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 32805.0,
+          "reload": 2.0,
+          "specialStats": {
+            "armorDebuff": 9841.5
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "dice": {
+      "baseRarity": "common",
+      "damage": 10.0,
+      "health": 10.0,
+      "reload": 2.5,
+      "specialStats": {
+        "criticalChance": "5.0%"
+      },
+      "notes": "5%の確率でダメージ35倍。全レアリティで確率は同じ",
+      "statsByRarity": {
+        "common": {
+          "damage": 10.0,
+          "health": 10.0,
+          "reload": 2.5,
+          "specialStats": {
+            "criticalChance": "5.0%"
+          }
+        },
+        "unusual": {
+          "damage": 30.0,
+          "health": 30.0,
+          "reload": 2.5,
+          "specialStats": {
+            "criticalChance": "5.0%"
+          }
+        },
+        "rare": {
+          "damage": 90.0,
+          "health": 90.0,
+          "reload": 2.5,
+          "specialStats": {
+            "criticalChance": "5.0%"
+          }
+        },
+        "epic": {
+          "damage": 270.0,
+          "health": 270.0,
+          "reload": 2.5,
+          "specialStats": {
+            "criticalChance": "5.0%"
+          }
+        },
+        "legendary": {
+          "damage": 810.0,
+          "health": 810.0,
+          "reload": 2.5,
+          "specialStats": {
+            "criticalChance": "5.0%"
+          }
+        },
+        "mythic": {
+          "damage": 2430.0,
+          "health": 2430.0,
+          "reload": 2.5,
+          "specialStats": {
+            "criticalChance": "5.0%"
+          }
+        },
+        "ultra": {
+          "damage": 7290.0,
+          "health": 7290.0,
+          "reload": 2.5,
+          "specialStats": {
+            "criticalChance": "5.0%"
+          }
+        },
+        "super": {
+          "damage": 21870.0,
+          "health": 21870.0,
+          "reload": 2.5,
+          "specialStats": {
+            "criticalChance": "5.0%"
+          }
+        },
+        "unique": {
+          "damage": 65610.0,
+          "health": 65610.0,
+          "reload": 2.5,
+          "specialStats": {
+            "criticalChance": "5.0%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "battery": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": null,
+      "reload": 2.5,
+      "specialStats": {
+        "lightningDamage": 12.0,
+        "bounces": 2,
+        "charges": 3
+      },
+      "notes": "HPなし。lightningDamageはアーマー無視。chargesは接触時に電撃を放つ回数(3回で壊れて再リロード)。bouncesは連鎖ヒット数、chargesは全レアリティ共通。bouncesはcommon2~unique10まで1ずつ増加",
+      "statsByRarity": {
+        "common": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 12.0,
+            "bounces": 2,
+            "charges": 3
+          }
+        },
+        "unusual": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 36.0,
+            "bounces": 6,
+            "charges": 9
+          }
+        },
+        "rare": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 108.0,
+            "bounces": 18,
+            "charges": 27
+          }
+        },
+        "epic": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 324.0,
+            "bounces": 54,
+            "charges": 81
+          }
+        },
+        "legendary": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 972.0,
+            "bounces": 162,
+            "charges": 243
+          }
+        },
+        "mythic": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 2916.0,
+            "bounces": 486,
+            "charges": 729
+          }
+        },
+        "ultra": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 8748.0,
+            "bounces": 1458,
+            "charges": 2187
+          }
+        },
+        "super": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 26244.0,
+            "bounces": 4374,
+            "charges": 6561
+          }
+        },
+        "unique": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 78732.0,
+            "bounces": 13122,
+            "charges": 19683
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "chip": {
+      "baseRarity": "common",
+      "damage": 7.0,
+      "health": 1.0,
+      "reload": 2.5,
+      "specialStats": {
+        "evasion": "90%"
+      },
+      "notes": "被ダメージを90%の確率で回避。全レアリティ共通",
+      "statsByRarity": {
+        "common": {
+          "damage": 7.0,
+          "health": 1.0,
+          "reload": 2.5,
+          "specialStats": {
+            "evasion": "90%"
+          }
+        },
+        "unusual": {
+          "damage": 21.0,
+          "health": 3.0,
+          "reload": 2.5,
+          "specialStats": {
+            "evasion": "90%"
+          }
+        },
+        "rare": {
+          "damage": 63.0,
+          "health": 9.0,
+          "reload": 2.5,
+          "specialStats": {
+            "evasion": "90%"
+          }
+        },
+        "epic": {
+          "damage": 189.0,
+          "health": 27.0,
+          "reload": 2.5,
+          "specialStats": {
+            "evasion": "90%"
+          }
+        },
+        "legendary": {
+          "damage": 567.0,
+          "health": 81.0,
+          "reload": 2.5,
+          "specialStats": {
+            "evasion": "90%"
+          }
+        },
+        "mythic": {
+          "damage": 1701.0,
+          "health": 243.0,
+          "reload": 2.5,
+          "specialStats": {
+            "evasion": "90%"
+          }
+        },
+        "ultra": {
+          "damage": 5103.0,
+          "health": 729.0,
+          "reload": 2.5,
+          "specialStats": {
+            "evasion": "90%"
+          }
+        },
+        "super": {
+          "damage": 15309.0,
+          "health": 2187.0,
+          "reload": 2.5,
+          "specialStats": {
+            "evasion": "90%"
+          }
+        },
+        "unique": {
+          "damage": 45927.0,
+          "health": 6561.0,
+          "reload": 2.5,
+          "specialStats": {
+            "evasion": "90%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "glass": {
+      "baseRarity": "common",
+      "damage": 22.0,
+      "health": null,
+      "reload": 2.5,
+      "specialStats": {
+        "hitInterval": "1 second"
+      },
+      "notes": "壊れない。ヒット後1秒間は同じモブに再ヒットしない(Leech等の複数部位モブは部位ごとに判定)。軌道固定、吸い付きなし",
+      "statsByRarity": {
+        "common": {
+          "damage": 22.0,
+          "reload": 2.5,
+          "specialStats": {
+            "hitInterval": "1 second"
+          }
+        },
+        "unusual": {
+          "damage": 66.0,
+          "reload": 2.5,
+          "specialStats": {
+            "hitInterval": "1 second"
+          }
+        },
+        "rare": {
+          "damage": 198.0,
+          "reload": 2.5,
+          "specialStats": {
+            "hitInterval": "1 second"
+          }
+        },
+        "epic": {
+          "damage": 594.0,
+          "reload": 2.5,
+          "specialStats": {
+            "hitInterval": "1 second"
+          }
+        },
+        "legendary": {
+          "damage": 1782.0,
+          "reload": 2.5,
+          "specialStats": {
+            "hitInterval": "1 second"
+          }
+        },
+        "mythic": {
+          "damage": 5346.0,
+          "reload": 2.5,
+          "specialStats": {
+            "hitInterval": "1 second"
+          }
+        },
+        "ultra": {
+          "damage": 16038.0,
+          "reload": 2.5,
+          "specialStats": {
+            "hitInterval": "1 second"
+          }
+        },
+        "super": {
+          "damage": 48114.0,
+          "reload": 2.5,
+          "specialStats": {
+            "hitInterval": "1 second"
+          }
+        },
+        "unique": {
+          "damage": 144342.0,
+          "reload": 2.5,
+          "specialStats": {
+            "hitInterval": "1 second"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "domino": {
+      "baseRarity": "common",
+      "damage": "0~36.0",
+      "health": 32.0,
+      "reload": 1.0,
+      "notes": "0~6の数字を2回引き掛け算した値がダメージ。リロードごとに出目変化",
+      "statsByRarity": {
+        "common": {
+          "health": 32.0,
+          "reload": 1.0
+        },
+        "unusual": {
+          "health": 96.0,
+          "reload": 1.0
+        },
+        "rare": {
+          "health": 288.0,
+          "reload": 1.0
+        },
+        "epic": {
+          "health": 864.0,
+          "reload": 1.0
+        },
+        "legendary": {
+          "health": 2592.0,
+          "reload": 1.0
+        },
+        "mythic": {
+          "health": 7776.0,
+          "reload": 1.0
+        },
+        "ultra": {
+          "health": 23328.0,
+          "reload": 1.0
+        },
+        "super": {
+          "health": 69984.0,
+          "reload": 1.0
+        },
+        "unique": {
+          "health": 209952.0,
+          "reload": 1.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "laser": {
+      "baseRarity": "common",
+      "damage": 5.0,
+      "health": 26.6,
+      "reload": 5.0,
+      "specialStats": {
+        "lightningDamagePerSecond": 50.0
+      },
+      "notes": "貫通レーザーを照射し続ける。レーザー部分はlightning damage、飛翔物には無効",
+      "statsByRarity": {
+        "common": {
+          "damage": 5.0,
+          "health": 26.6,
+          "reload": 5.0,
+          "specialStats": {
+            "lightningDamagePerSecond": 50.0
+          }
+        },
+        "unusual": {
+          "damage": 15.0,
+          "health": 79.8,
+          "reload": 5.0,
+          "specialStats": {
+            "lightningDamagePerSecond": 150.0
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 239.4,
+          "reload": 5.0,
+          "specialStats": {
+            "lightningDamagePerSecond": 450.0
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 718.2,
+          "reload": 5.0,
+          "specialStats": {
+            "lightningDamagePerSecond": 1350.0
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 2154.6,
+          "reload": 5.0,
+          "specialStats": {
+            "lightningDamagePerSecond": 4050.0
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 6463.8,
+          "reload": 5.0,
+          "specialStats": {
+            "lightningDamagePerSecond": 12150.0
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 19391.4,
+          "reload": 5.0,
+          "specialStats": {
+            "lightningDamagePerSecond": 36450.0
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 58174.2,
+          "reload": 5.0,
+          "specialStats": {
+            "lightningDamagePerSecond": 109350.0
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 174522.6,
+          "reload": 5.0,
+          "specialStats": {
+            "lightningDamagePerSecond": 328050.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "triangle": {
+      "baseRarity": "common",
+      "damage": "5.0 + 4.0 per triangle",
+      "health": 10.0,
+      "reload": 2.0,
+      "notes": "同レアリティのTriangleを装備している数だけ、装備中の全同レアTriangleの攻撃力が上昇(1個につき0.8倍分)",
+      "statsByRarity": {
+        "common": {
+          "health": 10.0,
+          "reload": 2.0
+        },
+        "unusual": {
+          "health": 30.0,
+          "reload": 2.0
+        },
+        "rare": {
+          "health": 90.0,
+          "reload": 2.0
+        },
+        "epic": {
+          "health": 270.0,
+          "reload": 2.0
+        },
+        "legendary": {
+          "health": 810.0,
+          "reload": 2.0
+        },
+        "mythic": {
+          "health": 2430.0,
+          "reload": 2.0
+        },
+        "ultra": {
+          "health": 7290.0,
+          "reload": 2.0
+        },
+        "super": {
+          "health": 21870.0,
+          "reload": 2.0
+        },
+        "unique": {
+          "health": 65610.0,
+          "reload": 2.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "iris": {
+      "baseRarity": "unusual",
+      "damage": 15.0,
+      "health": 15.0,
+      "reload": 4.0,
+      "specialStats": {
+        "poisonPerSecond": 70.0
+      },
+      "notes": "poisonはアーマー貫通、3秒持続、多段ヒットでもタイマーリセットのみ蓄積なし。Unusualからのみ存在",
+      "statsByRarity": {
+        "unusual": {
+          "damage": 15.0,
+          "health": 15.0,
+          "reload": 4.0,
+          "specialStats": {
+            "poisonPerSecond": 70.0
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 45.0,
+          "reload": 4.0,
+          "specialStats": {
+            "poisonPerSecond": 210.0
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 135.0,
+          "reload": 4.0,
+          "specialStats": {
+            "poisonPerSecond": 630.0
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 405.0,
+          "reload": 4.0,
+          "specialStats": {
+            "poisonPerSecond": 1890.0
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 1215.0,
+          "reload": 4.0,
+          "specialStats": {
+            "poisonPerSecond": 5670.0
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 3645.0,
+          "reload": 4.0,
+          "specialStats": {
+            "poisonPerSecond": 17010.0
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 10935.0,
+          "reload": 4.0,
+          "specialStats": {
+            "poisonPerSecond": 51030.0
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 32805.0,
+          "reload": 4.0,
+          "specialStats": {
+            "poisonPerSecond": 153090.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "lightning": {
+      "baseRarity": "unusual",
+      "damage": null,
+      "health": null,
+      "reload": 2.5,
+      "specialStats": {
+        "lightningDamage": 36.0,
+        "bounces": 3
+      },
+      "notes": "本体ダメージなし、lightning damageはアーマー貫通。bouncesはUnusual3~Unique10まで1ずつ増加。Unusualからのみ存在",
+      "statsByRarity": {
+        "unusual": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 36.0,
+            "bounces": 3
+          }
+        },
+        "rare": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 108.0,
+            "bounces": 9
+          }
+        },
+        "epic": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 324.0,
+            "bounces": 27
+          }
+        },
+        "legendary": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 972.0,
+            "bounces": 81
+          }
+        },
+        "mythic": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 2916.0,
+            "bounces": 243
+          }
+        },
+        "ultra": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 8748.0,
+            "bounces": 729
+          }
+        },
+        "super": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 26244.0,
+            "bounces": 2187
+          }
+        },
+        "unique": {
+          "reload": 2.5,
+          "specialStats": {
+            "lightningDamage": 78732.0,
+            "bounces": 6561
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "pearl": {
+      "baseRarity": "unusual",
+      "damage": 60.0,
+      "health": 150.0,
+      "reload": "4.0s + 0.5s",
+      "notes": "リロード完了後攻撃状態で少し飛んで設置される(扱いにくい)。攻撃解除で戻る。Unusualからのみ存在",
+      "statsByRarity": {
+        "unusual": {
+          "damage": 60.0,
+          "health": 150.0
+        },
+        "rare": {
+          "damage": 180.0,
+          "health": 450.0
+        },
+        "epic": {
+          "damage": 540.0,
+          "health": 1350.0
+        },
+        "legendary": {
+          "damage": 1620.0,
+          "health": 4050.0
+        },
+        "mythic": {
+          "damage": 4860.0,
+          "health": 12150.0
+        },
+        "ultra": {
+          "damage": 14580.0,
+          "health": 36450.0
+        },
+        "super": {
+          "damage": 43740.0,
+          "health": 109350.0
+        },
+        "unique": {
+          "damage": 131220.0,
+          "health": 328050.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "privet": {
+      "baseRarity": "unusual",
+      "damage": null,
+      "health": 0.1,
+      "reload": 2.5,
+      "specialStats": {
+        "extraPoisonSeconds": 2.0
+      },
+      "notes": "ダメージなし。ヒットしたモブの毒ダメージ持続時間を延長(蓄積)。extraPoisonは全レアリティ2.0s固定。reloadはUnusual2.5s~Unique0.2sまでレアリティごとに短縮",
+      "statsByRarity": {
+        "unusual": {
+          "health": 0.1,
+          "reload": 2.5,
+          "specialStats": {
+            "extraPoisonSeconds": 2.0
+          }
+        },
+        "rare": {
+          "health": 0.3,
+          "reload": 1.8,
+          "specialStats": {
+            "extraPoisonSeconds": 6.0
+          }
+        },
+        "epic": {
+          "health": 0.9,
+          "reload": 1.2,
+          "specialStats": {
+            "extraPoisonSeconds": 18.0
+          }
+        },
+        "legendary": {
+          "health": 2.7,
+          "reload": 0.9,
+          "specialStats": {
+            "extraPoisonSeconds": 54.0
+          }
+        },
+        "mythic": {
+          "health": 8.1,
+          "reload": 0.8,
+          "specialStats": {
+            "extraPoisonSeconds": 162.0
+          }
+        },
+        "ultra": {
+          "health": 24.3,
+          "reload": 0.4,
+          "specialStats": {
+            "extraPoisonSeconds": 486.0
+          }
+        },
+        "super": {
+          "health": 72.9,
+          "reload": 0.3,
+          "specialStats": {
+            "extraPoisonSeconds": 1458.0
+          }
+        },
+        "unique": {
+          "health": 218.7,
+          "reload": 0.2,
+          "specialStats": {
+            "extraPoisonSeconds": 4374.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "bubble": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": 1.0,
+      "reload": "2.0s + 0.7s",
+      "notes": "防御状態で破裂し反対方向へ移動。reloadはレアリティごとに短縮(Common2.0+0.7~Unique0+0.01)",
+      "statsByRarity": {
+        "common": {
+          "health": 1.0,
+          "reload": "2.0s + 0.7s"
+        },
+        "unusual": {
+          "health": 3.0,
+          "reload": "1.8s + 0.6s"
+        },
+        "rare": {
+          "health": 9.0,
+          "reload": "1.5s + 0.5s"
+        },
+        "epic": {
+          "health": 27.0,
+          "reload": "1.2s + 0.4s"
+        },
+        "legendary": {
+          "health": 81.0,
+          "reload": "1.0s + 0.3s"
+        },
+        "mythic": {
+          "health": 243.0,
+          "reload": "0.8s + 0.2s"
+        },
+        "ultra": {
+          "health": 729.0,
+          "reload": "0.5s + 0.1s"
+        },
+        "super": {
+          "health": 2187.0,
+          "reload": "0.2s + 0.1s"
+        },
+        "unique": {
+          "health": 6561.0,
+          "reload": "0s + 0.01s"
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "clover": {
+      "baseRarity": "common",
+      "damage": 10.0,
+      "health": 10.0,
+      "reload": 2.5,
+      "specialStats": {
+        "luck": 0.1
+      },
+      "notes": "diceのcritical率やモブ湧き率を上昇。1人1つのみ装備可、湧き率効果のみ他プレイヤーと加算。luckはCommon0.1~Unique0.9まで0.1刻み",
+      "statsByRarity": {
+        "common": {
+          "damage": 10.0,
+          "health": 10.0,
+          "reload": 2.5,
+          "specialStats": {
+            "luck": 0.1
+          }
+        },
+        "unusual": {
+          "damage": 30.0,
+          "health": 30.0,
+          "reload": 2.5,
+          "specialStats": {
+            "luck": 0.3
+          }
+        },
+        "rare": {
+          "damage": 90.0,
+          "health": 90.0,
+          "reload": 2.5,
+          "specialStats": {
+            "luck": 0.9
+          }
+        },
+        "epic": {
+          "damage": 270.0,
+          "health": 270.0,
+          "reload": 2.5,
+          "specialStats": {
+            "luck": 2.7
+          }
+        },
+        "legendary": {
+          "damage": 810.0,
+          "health": 810.0,
+          "reload": 2.5,
+          "specialStats": {
+            "luck": 8.1
+          }
+        },
+        "mythic": {
+          "damage": 2430.0,
+          "health": 2430.0,
+          "reload": 2.5,
+          "specialStats": {
+            "luck": 24.3
+          }
+        },
+        "ultra": {
+          "damage": 7290.0,
+          "health": 7290.0,
+          "reload": 2.5,
+          "specialStats": {
+            "luck": 72.9
+          }
+        },
+        "super": {
+          "damage": 21870.0,
+          "health": 21870.0,
+          "reload": 2.5,
+          "specialStats": {
+            "luck": 218.7
+          }
+        },
+        "unique": {
+          "damage": 65610.0,
+          "health": 65610.0,
+          "reload": 2.5,
+          "specialStats": {
+            "luck": 656.1
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "bulb": {
+      "baseRarity": "common",
+      "damage": 5.0,
+      "health": 10.0,
+      "reload": 1.0,
+      "specialStats": {
+        "radius": 300.0
+      },
+      "notes": "モブからの被発見距離を拡大(2個装備しても増えない)。radiusのレアリティ倍率はdamageと同じ3倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 5.0,
+          "health": 10.0,
+          "reload": 1.0,
+          "specialStats": {
+            "radius": 300.0
+          }
+        },
+        "unusual": {
+          "damage": 15.0,
+          "health": 30.0,
+          "reload": 1.0,
+          "specialStats": {
+            "radius": 900.0
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 90.0,
+          "reload": 1.0,
+          "specialStats": {
+            "radius": 2700.0
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 270.0,
+          "reload": 1.0,
+          "specialStats": {
+            "radius": 8100.0
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 810.0,
+          "reload": 1.0,
+          "specialStats": {
+            "radius": 24300.0
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 2430.0,
+          "reload": 1.0,
+          "specialStats": {
+            "radius": 72900.0
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 7290.0,
+          "reload": 1.0,
+          "specialStats": {
+            "radius": 218700.0
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 21870.0,
+          "reload": 1.0,
+          "specialStats": {
+            "radius": 656100.0
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 65610.0,
+          "reload": 1.0,
+          "specialStats": {
+            "radius": 1968300.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "cog": {
+      "baseRarity": "common",
+      "damage": 19.0,
+      "health": 13.0,
+      "reload": 2.5,
+      "notes": "装備するとペタルの回転がカクカクした間欠的な動きになる",
+      "statsByRarity": {
+        "common": {
+          "damage": 19.0,
+          "health": 13.0,
+          "reload": 2.5
+        },
+        "unusual": {
+          "damage": 57.0,
+          "health": 39.0,
+          "reload": 2.5
+        },
+        "rare": {
+          "damage": 171.0,
+          "health": 117.0,
+          "reload": 2.5
+        },
+        "epic": {
+          "damage": 513.0,
+          "health": 351.0,
+          "reload": 2.5
+        },
+        "legendary": {
+          "damage": 1539.0,
+          "health": 1053.0,
+          "reload": 2.5
+        },
+        "mythic": {
+          "damage": 4617.0,
+          "health": 3159.0,
+          "reload": 2.5
+        },
+        "ultra": {
+          "damage": 13851.0,
+          "health": 9477.0,
+          "reload": 2.5
+        },
+        "super": {
+          "damage": 41553.0,
+          "health": 28431.0,
+          "reload": 2.5
+        },
+        "unique": {
+          "damage": 124659.0,
+          "health": 85293.0,
+          "reload": 2.5
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "dust": {
+      "baseRarity": "common",
+      "damage": 4.3,
+      "health": 1.7,
+      "reload": 0.8,
+      "notes": "全レアリティ3粒構成",
+      "statsByRarity": {
+        "common": {
+          "damage": 4.3,
+          "health": 1.7,
+          "reload": 0.8
+        },
+        "unusual": {
+          "damage": 12.9,
+          "health": 5.1,
+          "reload": 0.8
+        },
+        "rare": {
+          "damage": 38.7,
+          "health": 15.3,
+          "reload": 0.8
+        },
+        "epic": {
+          "damage": 116.1,
+          "health": 45.9,
+          "reload": 0.8
+        },
+        "legendary": {
+          "damage": 348.3,
+          "health": 137.7,
+          "reload": 0.8
+        },
+        "mythic": {
+          "damage": 1044.9,
+          "health": 413.1,
+          "reload": 0.8
+        },
+        "ultra": {
+          "damage": 3134.7,
+          "health": 1239.3,
+          "reload": 0.8
+        },
+        "super": {
+          "damage": 9404.1,
+          "health": 3717.9,
+          "reload": 0.8
+        },
+        "unique": {
+          "damage": 28212.3,
+          "health": 11153.7,
+          "reload": 0.8
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "poo": {
+      "baseRarity": "unusual",
+      "damage": 15.0,
+      "health": 15.0,
+      "reload": 2.5,
+      "specialStats": {
+        "mobAggroRangeReduction": "-43.75%"
+      },
+      "notes": "Unusualからのみ存在。装備中のみ効果、リロード中は無効。Unusual-43.75%~Unique-100%まで段階増加",
+      "statsByRarity": {
+        "unusual": {
+          "damage": 15.0,
+          "health": 15.0,
+          "reload": 2.5,
+          "specialStats": {
+            "mobAggroRangeReduction": "-43.75%"
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 45.0,
+          "reload": 2.5,
+          "specialStats": {
+            "mobAggroRangeReduction": "-57.81%"
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 135.0,
+          "reload": 2.5,
+          "specialStats": {
+            "mobAggroRangeReduction": "-68.36%"
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 405.0,
+          "reload": 2.5,
+          "specialStats": {
+            "mobAggroRangeReduction": "-76.27%"
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 1215.0,
+          "reload": 2.5,
+          "specialStats": {
+            "mobAggroRangeReduction": "-82.2%"
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 3645.0,
+          "reload": 2.5,
+          "specialStats": {
+            "mobAggroRangeReduction": "-86.65%"
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 10935.0,
+          "reload": 2.5,
+          "specialStats": {
+            "mobAggroRangeReduction": "-90.5%"
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 32805.0,
+          "reload": 2.5,
+          "specialStats": {
+            "mobAggroRangeReduction": "-100%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "magnet": {
+      "baseRarity": "rare",
+      "damage": 9.0,
+      "health": 270.0,
+      "reload": 1.5,
+      "specialStats": {
+        "pickupRange": 240
+      },
+      "notes": "Rareからのみ存在。回収範囲拡大、重複せず1つのみ装備可。Rare240~Unique1320まで段階増加",
+      "statsByRarity": {
+        "rare": {
+          "damage": 9.0,
+          "health": 270.0,
+          "reload": 1.5,
+          "specialStats": {
+            "pickupRange": 240
+          }
+        },
+        "epic": {
+          "damage": 27.0,
+          "health": 810.0,
+          "reload": 1.5,
+          "specialStats": {
+            "pickupRange": 720
+          }
+        },
+        "legendary": {
+          "damage": 81.0,
+          "health": 2430.0,
+          "reload": 1.5,
+          "specialStats": {
+            "pickupRange": 2160
+          }
+        },
+        "mythic": {
+          "damage": 243.0,
+          "health": 7290.0,
+          "reload": 1.5,
+          "specialStats": {
+            "pickupRange": 6480
+          }
+        },
+        "ultra": {
+          "damage": 729.0,
+          "health": 21870.0,
+          "reload": 1.5,
+          "specialStats": {
+            "pickupRange": 19440
+          }
+        },
+        "super": {
+          "damage": 2187.0,
+          "health": 65610.0,
+          "reload": 1.5,
+          "specialStats": {
+            "pickupRange": 58320
+          }
+        },
+        "unique": {
+          "damage": 6561.0,
+          "health": 196830.0,
+          "reload": 1.5,
+          "specialStats": {
+            "pickupRange": 174960
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "yin_yang": {
+      "baseRarity": "rare",
+      "damage": 90.0,
+      "health": 90.0,
+      "reload": 2.0,
+      "notes": "Rareからのみ存在。装備数がペタル軌道の数になり、奇数個で軌道が反時計回りになる",
+      "statsByRarity": {
+        "rare": {
+          "damage": 90.0,
+          "health": 90.0,
+          "reload": 2.0
+        },
+        "epic": {
+          "damage": 270.0,
+          "health": 270.0,
+          "reload": 2.0
+        },
+        "legendary": {
+          "damage": 810.0,
+          "health": 810.0,
+          "reload": 2.0
+        },
+        "mythic": {
+          "damage": 2430.0,
+          "health": 2430.0,
+          "reload": 2.0
+        },
+        "ultra": {
+          "damage": 7290.0,
+          "health": 7290.0,
+          "reload": 2.0
+        },
+        "super": {
+          "damage": 21870.0,
+          "health": 21870.0,
+          "reload": 2.0
+        },
+        "unique": {
+          "damage": 65610.0,
+          "health": 65610.0,
+          "reload": 2.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "powder": {
+      "baseRarity": "rare",
+      "damage": null,
+      "health": 90.0,
+      "reload": 4.0,
+      "specialStats": {
+        "movementSpeed": "+75%"
+      },
+      "notes": "Rareからのみ存在。移動速度上昇。Rare+75%~Unique+300%まで段階増加(Legendary/Mythicは同値+150%)",
+      "statsByRarity": {
+        "rare": {
+          "health": 90.0,
+          "reload": 4.0,
+          "specialStats": {
+            "movementSpeed": "+75%"
+          }
+        },
+        "epic": {
+          "health": 270.0,
+          "reload": 4.0,
+          "specialStats": {
+            "movementSpeed": "+75%"
+          }
+        },
+        "legendary": {
+          "health": 810.0,
+          "reload": 4.0,
+          "specialStats": {
+            "movementSpeed": "+75%"
+          }
+        },
+        "mythic": {
+          "health": 2430.0,
+          "reload": 4.0,
+          "specialStats": {
+            "movementSpeed": "+75%"
+          }
+        },
+        "ultra": {
+          "health": 7290.0,
+          "reload": 4.0,
+          "specialStats": {
+            "movementSpeed": "+75%"
+          }
+        },
+        "super": {
+          "health": 21870.0,
+          "reload": 4.0,
+          "specialStats": {
+            "movementSpeed": "+75%"
+          }
+        },
+        "unique": {
+          "health": 65610.0,
+          "reload": 4.0,
+          "specialStats": {
+            "movementSpeed": "+75%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "faster": {
+      "baseRarity": "common",
+      "damage": 12.0,
+      "health": 5.0,
+      "reload": 2.5,
+      "specialStats": {
+        "radPerSecond": 0.5
+      },
+      "notes": "ペタル軌道速度上昇、スタック可能。radはCommon0.5~Unique2.1まで0.2刻み",
+      "statsByRarity": {
+        "common": {
+          "damage": 12.0,
+          "health": 5.0,
+          "reload": 2.5,
+          "specialStats": {
+            "radPerSecond": 0.5
+          }
+        },
+        "unusual": {
+          "damage": 36.0,
+          "health": 15.0,
+          "reload": 2.5,
+          "specialStats": {
+            "radPerSecond": 1.5
+          }
+        },
+        "rare": {
+          "damage": 108.0,
+          "health": 45.0,
+          "reload": 2.5,
+          "specialStats": {
+            "radPerSecond": 4.5
+          }
+        },
+        "epic": {
+          "damage": 324.0,
+          "health": 135.0,
+          "reload": 2.5,
+          "specialStats": {
+            "radPerSecond": 13.5
+          }
+        },
+        "legendary": {
+          "damage": 972.0,
+          "health": 405.0,
+          "reload": 2.5,
+          "specialStats": {
+            "radPerSecond": 40.5
+          }
+        },
+        "mythic": {
+          "damage": 2916.0,
+          "health": 1215.0,
+          "reload": 2.5,
+          "specialStats": {
+            "radPerSecond": 121.5
+          }
+        },
+        "ultra": {
+          "damage": 8748.0,
+          "health": 3645.0,
+          "reload": 2.5,
+          "specialStats": {
+            "radPerSecond": 364.5
+          }
+        },
+        "super": {
+          "damage": 26244.0,
+          "health": 10935.0,
+          "reload": 2.5,
+          "specialStats": {
+            "radPerSecond": 1093.5
+          }
+        },
+        "unique": {
+          "damage": 78732.0,
+          "health": 32805.0,
+          "reload": 2.5,
+          "specialStats": {
+            "radPerSecond": 3280.5
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "cactus": {
+      "baseRarity": "common",
+      "damage": 7.0,
+      "health": 15.0,
+      "reload": 1.0,
+      "specialStats": {
+        "extraHealth": 30.0
+      },
+      "notes": "装備で体力増加、スタック可能。extraHealthのレアリティ倍率は3倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 7.0,
+          "health": 15.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraHealth": 30.0
+          }
+        },
+        "unusual": {
+          "damage": 21.0,
+          "health": 45.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraHealth": 90.0
+          }
+        },
+        "rare": {
+          "damage": 63.0,
+          "health": 135.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraHealth": 270.0
+          }
+        },
+        "epic": {
+          "damage": 189.0,
+          "health": 405.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraHealth": 810.0
+          }
+        },
+        "legendary": {
+          "damage": 567.0,
+          "health": 1215.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraHealth": 2430.0
+          }
+        },
+        "mythic": {
+          "damage": 1701.0,
+          "health": 3645.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraHealth": 7290.0
+          }
+        },
+        "ultra": {
+          "damage": 5103.0,
+          "health": 10935.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraHealth": 21870.0
+          }
+        },
+        "super": {
+          "damage": 15309.0,
+          "health": 32805.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraHealth": 65610.0
+          }
+        },
+        "unique": {
+          "damage": 45927.0,
+          "health": 98415.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraHealth": 196830.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "jelly": {
+      "baseRarity": "common",
+      "damage": 10.0,
+      "health": 10.0,
+      "reload": 3.0,
+      "specialStats": {
+        "knockback": 300
+      },
+      "notes": "触れたモブを反対方向に吹き飛ばす。knockbackはCommon300~Unique120000まで非線形増加",
+      "statsByRarity": {
+        "common": {
+          "damage": 10.0,
+          "health": 10.0,
+          "reload": 3.0,
+          "specialStats": {
+            "knockback": 300
+          }
+        },
+        "unusual": {
+          "damage": 30.0,
+          "health": 30.0,
+          "reload": 3.0,
+          "specialStats": {
+            "knockback": 900
+          }
+        },
+        "rare": {
+          "damage": 90.0,
+          "health": 90.0,
+          "reload": 3.0,
+          "specialStats": {
+            "knockback": 2700
+          }
+        },
+        "epic": {
+          "damage": 270.0,
+          "health": 270.0,
+          "reload": 3.0,
+          "specialStats": {
+            "knockback": 8100
+          }
+        },
+        "legendary": {
+          "damage": 810.0,
+          "health": 810.0,
+          "reload": 3.0,
+          "specialStats": {
+            "knockback": 24300
+          }
+        },
+        "mythic": {
+          "damage": 2430.0,
+          "health": 2430.0,
+          "reload": 3.0,
+          "specialStats": {
+            "knockback": 72900
+          }
+        },
+        "ultra": {
+          "damage": 7290.0,
+          "health": 7290.0,
+          "reload": 3.0,
+          "specialStats": {
+            "knockback": 218700
+          }
+        },
+        "super": {
+          "damage": 21870.0,
+          "health": 21870.0,
+          "reload": 3.0,
+          "specialStats": {
+            "knockback": 656100
+          }
+        },
+        "unique": {
+          "damage": 65610.0,
+          "health": 65610.0,
+          "reload": 3.0,
+          "specialStats": {
+            "knockback": 1968300
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "compass": {
+      "baseRarity": "ultra",
+      "damage": 729.0,
+      "health": 29160.0,
+      "reload": "2.5s + 3.0s",
+      "notes": "Ultraからのみ存在。セカンドリロード後3秒でマップ内のSuperの方向を指す(いなければ3秒毎に回転)",
+      "statsByRarity": {
+        "ultra": {
+          "damage": 729.0,
+          "health": 29160.0
+        },
+        "super": {
+          "damage": 2187.0,
+          "health": 87480.0
+        },
+        "unique": {
+          "damage": 6561.0,
+          "health": 262440.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "mjolnir": {
+      "baseRarity": "unique",
+      "damage": null,
+      "health": 328050.0,
+      "reload": 8.0,
+      "specialStats": {
+        "lightningDamage": 328050.0
+      },
+      "notes": "Uniqueのみ存在",
+      "statsByRarity": {
+        "unique": {
+          "health": 328050.0,
+          "reload": 8.0,
+          "specialStats": {
+            "lightningDamage": 328050.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "soil": {
+      "baseRarity": "common",
+      "damage": 10.0,
+      "health": 10.0,
+      "reload": 2.5,
+      "specialStats": {
+        "extraHealth": 50.0,
+        "flowerRadius": 10
+      },
+      "notes": "flowerRadiusで本体が大きくなり、1個につき移動速度-8%(複数装備で加算)。extraHealthはCactus等と重複可、レアリティ3倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 10.0,
+          "health": 10.0,
+          "reload": 2.5,
+          "specialStats": {
+            "extraHealth": 50.0,
+            "flowerRadius": 10
+          }
+        },
+        "unusual": {
+          "damage": 30.0,
+          "health": 30.0,
+          "reload": 2.5,
+          "specialStats": {
+            "extraHealth": 150.0,
+            "flowerRadius": 30
+          }
+        },
+        "rare": {
+          "damage": 90.0,
+          "health": 90.0,
+          "reload": 2.5,
+          "specialStats": {
+            "extraHealth": 450.0,
+            "flowerRadius": 90
+          }
+        },
+        "epic": {
+          "damage": 270.0,
+          "health": 270.0,
+          "reload": 2.5,
+          "specialStats": {
+            "extraHealth": 1350.0,
+            "flowerRadius": 270
+          }
+        },
+        "legendary": {
+          "damage": 810.0,
+          "health": 810.0,
+          "reload": 2.5,
+          "specialStats": {
+            "extraHealth": 4050.0,
+            "flowerRadius": 810
+          }
+        },
+        "mythic": {
+          "damage": 2430.0,
+          "health": 2430.0,
+          "reload": 2.5,
+          "specialStats": {
+            "extraHealth": 12150.0,
+            "flowerRadius": 2430
+          }
+        },
+        "ultra": {
+          "damage": 7290.0,
+          "health": 7290.0,
+          "reload": 2.5,
+          "specialStats": {
+            "extraHealth": 36450.0,
+            "flowerRadius": 7290
+          }
+        },
+        "super": {
+          "damage": 21870.0,
+          "health": 21870.0,
+          "reload": 2.5,
+          "specialStats": {
+            "extraHealth": 109350.0,
+            "flowerRadius": 21870
+          }
+        },
+        "unique": {
+          "damage": 65610.0,
+          "health": 65610.0,
+          "reload": 2.5,
+          "specialStats": {
+            "extraHealth": 328050.0,
+            "flowerRadius": 65610
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "plank": {
+      "baseRarity": "common",
+      "damage": 18.0,
+      "health": 15.0,
+      "reload": 2.5,
+      "notes": "飛翔物に対して通常の20倍のダメージ。当たり判定は他ペタルの2倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 18.0,
+          "health": 15.0,
+          "reload": 2.5
+        },
+        "unusual": {
+          "damage": 54.0,
+          "health": 45.0,
+          "reload": 2.5
+        },
+        "rare": {
+          "damage": 162.0,
+          "health": 135.0,
+          "reload": 2.5
+        },
+        "epic": {
+          "damage": 486.0,
+          "health": 405.0,
+          "reload": 2.5
+        },
+        "legendary": {
+          "damage": 1458.0,
+          "health": 1215.0,
+          "reload": 2.5
+        },
+        "mythic": {
+          "damage": 4374.0,
+          "health": 3645.0,
+          "reload": 2.5
+        },
+        "ultra": {
+          "damage": 13122.0,
+          "health": 10935.0,
+          "reload": 2.5
+        },
+        "super": {
+          "damage": 39366.0,
+          "health": 32805.0,
+          "reload": 2.5
+        },
+        "unique": {
+          "damage": 118098.0,
+          "health": 98415.0,
+          "reload": 2.5
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "talisman": {
+      "baseRarity": "common",
+      "damage": 14.0,
+      "health": 15.0,
+      "reload": 2.5,
+      "specialStats": {
+        "flowerEvasion": "3%"
+      },
+      "notes": "被ダメージ時に確率回避、スタック・重複可。効果は乗算合成(例: Mythic5個で1-(1-0.18)^5=63%)。Common3%~Unique27%",
+      "statsByRarity": {
+        "common": {
+          "damage": 14.0,
+          "health": 15.0,
+          "reload": 2.5,
+          "specialStats": {
+            "flowerEvasion": "3%"
+          }
+        },
+        "unusual": {
+          "damage": 42.0,
+          "health": 45.0,
+          "reload": 2.5,
+          "specialStats": {
+            "flowerEvasion": "3%"
+          }
+        },
+        "rare": {
+          "damage": 126.0,
+          "health": 135.0,
+          "reload": 2.5,
+          "specialStats": {
+            "flowerEvasion": "3%"
+          }
+        },
+        "epic": {
+          "damage": 378.0,
+          "health": 405.0,
+          "reload": 2.5,
+          "specialStats": {
+            "flowerEvasion": "3%"
+          }
+        },
+        "legendary": {
+          "damage": 1134.0,
+          "health": 1215.0,
+          "reload": 2.5,
+          "specialStats": {
+            "flowerEvasion": "3%"
+          }
+        },
+        "mythic": {
+          "damage": 3402.0,
+          "health": 3645.0,
+          "reload": 2.5,
+          "specialStats": {
+            "flowerEvasion": "3%"
+          }
+        },
+        "ultra": {
+          "damage": 10206.0,
+          "health": 10935.0,
+          "reload": 2.5,
+          "specialStats": {
+            "flowerEvasion": "3%"
+          }
+        },
+        "super": {
+          "damage": 30618.0,
+          "health": 32805.0,
+          "reload": 2.5,
+          "specialStats": {
+            "flowerEvasion": "3%"
+          }
+        },
+        "unique": {
+          "damage": 91854.0,
+          "health": 98415.0,
+          "reload": 2.5,
+          "specialStats": {
+            "flowerEvasion": "3%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "amulet": {
+      "baseRarity": "common",
+      "damage": 0.0,
+      "health": 10.0,
+      "reload": 2.0,
+      "specialStats": {
+        "overhealConversion": "5.0%"
+      },
+      "notes": "最大HP超過分の回復をシールドに変換。レアリティごとに+5%、Uniqueで45%",
+      "statsByRarity": {
+        "common": {
+          "damage": 0.0,
+          "health": 10.0,
+          "reload": 2.0,
+          "specialStats": {
+            "overhealConversion": "5.0%"
+          }
+        },
+        "unusual": {
+          "damage": 0.0,
+          "health": 30.0,
+          "reload": 2.0,
+          "specialStats": {
+            "overhealConversion": "5.0%"
+          }
+        },
+        "rare": {
+          "damage": 0.0,
+          "health": 90.0,
+          "reload": 2.0,
+          "specialStats": {
+            "overhealConversion": "5.0%"
+          }
+        },
+        "epic": {
+          "damage": 0.0,
+          "health": 270.0,
+          "reload": 2.0,
+          "specialStats": {
+            "overhealConversion": "5.0%"
+          }
+        },
+        "legendary": {
+          "damage": 0.0,
+          "health": 810.0,
+          "reload": 2.0,
+          "specialStats": {
+            "overhealConversion": "5.0%"
+          }
+        },
+        "mythic": {
+          "damage": 0.0,
+          "health": 2430.0,
+          "reload": 2.0,
+          "specialStats": {
+            "overhealConversion": "5.0%"
+          }
+        },
+        "ultra": {
+          "damage": 0.0,
+          "health": 7290.0,
+          "reload": 2.0,
+          "specialStats": {
+            "overhealConversion": "5.0%"
+          }
+        },
+        "super": {
+          "damage": 0.0,
+          "health": 21870.0,
+          "reload": 2.0,
+          "specialStats": {
+            "overhealConversion": "5.0%"
+          }
+        },
+        "unique": {
+          "damage": 0.0,
+          "health": 65610.0,
+          "reload": 2.0,
+          "specialStats": {
+            "overhealConversion": "5.0%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "salt": {
+      "baseRarity": "common",
+      "damage": 10.0,
+      "health": 10.0,
+      "reload": 2.5,
+      "specialStats": {
+        "damageReflection": "30%"
+      },
+      "notes": "被ダメージ(飛翔物含む)を反射。スタック・重複可。Common30%~Unique110%",
+      "statsByRarity": {
+        "common": {
+          "damage": 10.0,
+          "health": 10.0,
+          "reload": 2.5,
+          "specialStats": {
+            "damageReflection": "30%"
+          }
+        },
+        "unusual": {
+          "damage": 30.0,
+          "health": 30.0,
+          "reload": 2.5,
+          "specialStats": {
+            "damageReflection": "30%"
+          }
+        },
+        "rare": {
+          "damage": 90.0,
+          "health": 90.0,
+          "reload": 2.5,
+          "specialStats": {
+            "damageReflection": "30%"
+          }
+        },
+        "epic": {
+          "damage": 270.0,
+          "health": 270.0,
+          "reload": 2.5,
+          "specialStats": {
+            "damageReflection": "30%"
+          }
+        },
+        "legendary": {
+          "damage": 810.0,
+          "health": 810.0,
+          "reload": 2.5,
+          "specialStats": {
+            "damageReflection": "30%"
+          }
+        },
+        "mythic": {
+          "damage": 2430.0,
+          "health": 2430.0,
+          "reload": 2.5,
+          "specialStats": {
+            "damageReflection": "30%"
+          }
+        },
+        "ultra": {
+          "damage": 7290.0,
+          "health": 7290.0,
+          "reload": 2.5,
+          "specialStats": {
+            "damageReflection": "30%"
+          }
+        },
+        "super": {
+          "damage": 21870.0,
+          "health": 21870.0,
+          "reload": 2.5,
+          "specialStats": {
+            "damageReflection": "30%"
+          }
+        },
+        "unique": {
+          "damage": 65610.0,
+          "health": 65610.0,
+          "reload": 2.5,
+          "specialStats": {
+            "damageReflection": "30%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "dandelion": {
+      "baseRarity": "common",
+      "damage": 24.0,
+      "health": 24.0,
+      "reload": 1.0,
+      "specialStats": {
+        "durationSeconds": 30.0
+      },
+      "notes": "ヒットした敵の回復効果を20%減少(重複、上限100%=5発)。全レアリティでdurationと減少率30%は共通。Mythic2粒、Ultraから3粒。軌道よりやや奥に出る",
+      "statsByRarity": {
+        "common": {
+          "damage": 24.0,
+          "health": 24.0,
+          "reload": 1.0,
+          "specialStats": {
+            "durationSeconds": 30.0
+          }
+        },
+        "unusual": {
+          "damage": 72.0,
+          "health": 72.0,
+          "reload": 1.0,
+          "specialStats": {
+            "durationSeconds": 90.0
+          }
+        },
+        "rare": {
+          "damage": 216.0,
+          "health": 216.0,
+          "reload": 1.0,
+          "specialStats": {
+            "durationSeconds": 270.0
+          }
+        },
+        "epic": {
+          "damage": 648.0,
+          "health": 648.0,
+          "reload": 1.0,
+          "specialStats": {
+            "durationSeconds": 810.0
+          }
+        },
+        "legendary": {
+          "damage": 1944.0,
+          "health": 1944.0,
+          "reload": 1.0,
+          "specialStats": {
+            "durationSeconds": 2430.0
+          }
+        },
+        "mythic": {
+          "damage": 5832.0,
+          "health": 5832.0,
+          "reload": 1.0,
+          "specialStats": {
+            "durationSeconds": 7290.0
+          }
+        },
+        "ultra": {
+          "damage": 17496.0,
+          "health": 17496.0,
+          "reload": 1.0,
+          "specialStats": {
+            "durationSeconds": 21870.0
+          }
+        },
+        "super": {
+          "damage": 52488.0,
+          "health": 52488.0,
+          "reload": 1.0,
+          "specialStats": {
+            "durationSeconds": 65610.0
+          }
+        },
+        "unique": {
+          "damage": 157464.0,
+          "health": 157464.0,
+          "reload": 1.0,
+          "specialStats": {
+            "durationSeconds": 196830.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "basil": {
+      "baseRarity": "mythic",
+      "damage": 1782.0,
+      "health": 2430.0,
+      "reload": 2.5,
+      "specialStats": {
+        "healBonus": "+45%"
+      },
+      "notes": "Mythicからのみ存在。回復量バフ、スタック・重複可。Mythic+45%~Unique+60%",
+      "statsByRarity": {
+        "mythic": {
+          "damage": 1782.0,
+          "health": 2430.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healBonus": "+45%"
+          }
+        },
+        "ultra": {
+          "damage": 5346.0,
+          "health": 7290.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healBonus": "+45%"
+          }
+        },
+        "super": {
+          "damage": 16038.0,
+          "health": 21870.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healBonus": "+45%"
+          }
+        },
+        "unique": {
+          "damage": 48114.0,
+          "health": 65610.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healBonus": "+45%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "pincer": {
+      "baseRarity": "common",
+      "damage": 15.0,
+      "health": 15.0,
+      "reload": 2.5,
+      "specialStats": {
+        "poisonPerSecond": 60.0
+      },
+      "notes": "ヒットしたモブに1秒間毒ダメージ+速度-50%",
+      "statsByRarity": {
+        "common": {
+          "damage": 15.0,
+          "health": 15.0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonPerSecond": 60.0
+          }
+        },
+        "unusual": {
+          "damage": 45.0,
+          "health": 45.0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonPerSecond": 180.0
+          }
+        },
+        "rare": {
+          "damage": 135.0,
+          "health": 135.0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonPerSecond": 540.0
+          }
+        },
+        "epic": {
+          "damage": 405.0,
+          "health": 405.0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonPerSecond": 1620.0
+          }
+        },
+        "legendary": {
+          "damage": 1215.0,
+          "health": 1215.0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonPerSecond": 4860.0
+          }
+        },
+        "mythic": {
+          "damage": 3645.0,
+          "health": 3645.0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonPerSecond": 14580.0
+          }
+        },
+        "ultra": {
+          "damage": 10935.0,
+          "health": 10935.0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonPerSecond": 43740.0
+          }
+        },
+        "super": {
+          "damage": 32805.0,
+          "health": 32805.0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonPerSecond": 131220.0
+          }
+        },
+        "unique": {
+          "damage": 98415.0,
+          "health": 98415.0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonPerSecond": 393660.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "moon": {
+      "baseRarity": "common",
+      "damage": 4.0,
+      "health": 5000.0,
+      "reload": 100.0,
+      "notes": "直径は花の6倍、プレイヤーから独立して移動。出現中は他ペタルがMoon周囲を回る。ペタル判定、モブのターゲット対象外。cotton/lotus/sponge/poo等の効果はmoonでなく花本体に適用",
+      "statsByRarity": {
+        "common": {
+          "damage": 4.0,
+          "health": 5000.0,
+          "reload": 100.0
+        },
+        "unusual": {
+          "damage": 12.0,
+          "health": 15000.0,
+          "reload": 100.0
+        },
+        "rare": {
+          "damage": 36.0,
+          "health": 45000.0,
+          "reload": 100.0
+        },
+        "epic": {
+          "damage": 108.0,
+          "health": 135000.0,
+          "reload": 100.0
+        },
+        "legendary": {
+          "damage": 324.0,
+          "health": 405000.0,
+          "reload": 100.0
+        },
+        "mythic": {
+          "damage": 972.0,
+          "health": 1215000.0,
+          "reload": 100.0
+        },
+        "ultra": {
+          "damage": 2916.0,
+          "health": 3645000.0,
+          "reload": 100.0
+        },
+        "super": {
+          "damage": 8748.0,
+          "health": 10935000.0,
+          "reload": 100.0
+        },
+        "unique": {
+          "damage": 26244.0,
+          "health": 32805000.0,
+          "reload": 100.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "mimic": {
+      "baseRarity": null,
+      "damage": 0,
+      "health": 0,
+      "reload": 0,
+      "notes": "左隣のスロットのペタルをコピーする。重複不可ペタルをコピーしても効果は増えない。Ultra/Super/Uniqueのみ存在",
+      "availableRarities": [
+        "ultra",
+        "super",
+        "unique"
+      ],
+      "statsByRarity": {
+        "ultra": {
+          "damage": 0,
+          "health": 0
+        },
+        "super": {
+          "damage": 0,
+          "health": 0
+        },
+        "unique": {
+          "damage": 0,
+          "health": 0
+        }
+      }
+    },
+    "golden_leaf": {
+      "baseRarity": "ultra",
+      "damage": 16038.0,
+      "health": 8748.0,
+      "reload": 2.5,
+      "specialStats": {
+        "petalReloadReduction": "-17.5%"
+      },
+      "notes": "Ultraからのみ存在。全ペタルのリロード短縮、スタック(乗算のため0にはならない)",
+      "statsByRarity": {
+        "ultra": {
+          "damage": 16038.0,
+          "health": 8748.0,
+          "reload": 2.5,
+          "specialStats": {
+            "petalReloadReduction": "-17.5%"
+          }
+        },
+        "super": {
+          "damage": 48114.0,
+          "health": 26244.0,
+          "reload": 2.5,
+          "specialStats": {
+            "petalReloadReduction": "-17.5%"
+          }
+        },
+        "unique": {
+          "damage": 144342.0,
+          "health": 78732.0,
+          "reload": 2.5,
+          "specialStats": {
+            "petalReloadReduction": "-17.5%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "rose": {
+      "baseRarity": "common",
+      "damage": 5.0,
+      "health": 5.0,
+      "reload": "3.5s + 1.5s",
+      "specialStats": {
+        "heal": 7.5
+      },
+      "notes": "セカンドリロード終了時に自身を回復。healのレアリティ倍率は3倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 5.0,
+          "health": 5.0,
+          "specialStats": {
+            "heal": 7.5
+          }
+        },
+        "unusual": {
+          "damage": 15.0,
+          "health": 15.0,
+          "specialStats": {
+            "heal": 22.5
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 45.0,
+          "specialStats": {
+            "heal": 67.5
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 135.0,
+          "specialStats": {
+            "heal": 202.5
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 405.0,
+          "specialStats": {
+            "heal": 607.5
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 1215.0,
+          "specialStats": {
+            "heal": 1822.5
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 3645.0,
+          "specialStats": {
+            "heal": 5467.5
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 10935.0,
+          "specialStats": {
+            "heal": 16402.5
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 32805.0,
+          "specialStats": {
+            "heal": 49207.5
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "shell": {
+      "baseRarity": "common",
+      "damage": 5.0,
+      "health": 25.0,
+      "reload": "3.5s + 1.0s",
+      "specialStats": {
+        "shield": 7.0
+      },
+      "notes": "セカンドリロード終了時にシールド(第2HP)回復。シールドは1秒に0.75%減衰。shieldのレアリティ倍率は3倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 5.0,
+          "health": 25.0,
+          "specialStats": {
+            "shield": 7.0
+          }
+        },
+        "unusual": {
+          "damage": 15.0,
+          "health": 75.0,
+          "specialStats": {
+            "shield": 21.0
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 225.0,
+          "specialStats": {
+            "shield": 63.0
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 675.0,
+          "specialStats": {
+            "shield": 189.0
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 2025.0,
+          "specialStats": {
+            "shield": 567.0
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 6075.0,
+          "specialStats": {
+            "shield": 1701.0
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 18225.0,
+          "specialStats": {
+            "shield": 5103.0
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 54675.0,
+          "specialStats": {
+            "shield": 15309.0
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 164025.0,
+          "specialStats": {
+            "shield": 45927.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "lotus": {
+      "baseRarity": "common",
+      "damage": 0,
+      "health": 0,
+      "reload": 2.5,
+      "specialStats": {
+        "poisonResistancePerSecond": 14.0
+      },
+      "notes": "毒ダメージのみ吸収。レアリティ倍率3倍",
+      "statsByRarity": {
+        "common": {
+          "damage": 0,
+          "health": 0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonResistancePerSecond": 14.0
+          }
+        },
+        "unusual": {
+          "damage": 0,
+          "health": 0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonResistancePerSecond": 42.0
+          }
+        },
+        "rare": {
+          "damage": 0,
+          "health": 0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonResistancePerSecond": 126.0
+          }
+        },
+        "epic": {
+          "damage": 0,
+          "health": 0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonResistancePerSecond": 378.0
+          }
+        },
+        "legendary": {
+          "damage": 0,
+          "health": 0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonResistancePerSecond": 1134.0
+          }
+        },
+        "mythic": {
+          "damage": 0,
+          "health": 0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonResistancePerSecond": 3402.0
+          }
+        },
+        "ultra": {
+          "damage": 0,
+          "health": 0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonResistancePerSecond": 10206.0
+          }
+        },
+        "super": {
+          "damage": 0,
+          "health": 0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonResistancePerSecond": 30618.0
+          }
+        },
+        "unique": {
+          "damage": 0,
+          "health": 0,
+          "reload": 2.5,
+          "specialStats": {
+            "poisonResistancePerSecond": 91854.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "cotton": {
+      "baseRarity": "common",
+      "damage": 0,
+      "health": 2.0,
+      "reload": 1.5,
+      "notes": "lotusのダメージ版。受けたダメージを吸収(シールドより先に判定、spongeより後)",
+      "statsByRarity": {
+        "common": {
+          "damage": 0,
+          "health": 2.0,
+          "reload": 1.5
+        },
+        "unusual": {
+          "damage": 0,
+          "health": 6.0,
+          "reload": 1.5
+        },
+        "rare": {
+          "damage": 0,
+          "health": 18.0,
+          "reload": 1.5
+        },
+        "epic": {
+          "damage": 0,
+          "health": 54.0,
+          "reload": 1.5
+        },
+        "legendary": {
+          "damage": 0,
+          "health": 162.0,
+          "reload": 1.5
+        },
+        "mythic": {
+          "damage": 0,
+          "health": 486.0,
+          "reload": 1.5
+        },
+        "ultra": {
+          "damage": 0,
+          "health": 1458.0,
+          "reload": 1.5
+        },
+        "super": {
+          "damage": 0,
+          "health": 4374.0,
+          "reload": 1.5
+        },
+        "unique": {
+          "damage": 0,
+          "health": 13122.0,
+          "reload": 1.5
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "rubber": {
+      "baseRarity": "common",
+      "damage": 1.0,
+      "health": 30.0,
+      "reload": 2.5,
+      "specialStats": {
+        "knockback": 0.3
+      },
+      "notes": "knockbackはレアリティごとに+0.3(Uniqueで2.7)。装備でモブ接触時の自身の吹き飛びが増加。敵のlightning damageを吸収",
+      "statsByRarity": {
+        "common": {
+          "damage": 1.0,
+          "health": 30.0,
+          "reload": 2.5,
+          "specialStats": {
+            "knockback": 0.3
+          }
+        },
+        "unusual": {
+          "damage": 3.0,
+          "health": 90.0,
+          "reload": 2.5,
+          "specialStats": {
+            "knockback": 0.9
+          }
+        },
+        "rare": {
+          "damage": 9.0,
+          "health": 270.0,
+          "reload": 2.5,
+          "specialStats": {
+            "knockback": 2.7
+          }
+        },
+        "epic": {
+          "damage": 27.0,
+          "health": 810.0,
+          "reload": 2.5,
+          "specialStats": {
+            "knockback": 8.1
+          }
+        },
+        "legendary": {
+          "damage": 81.0,
+          "health": 2430.0,
+          "reload": 2.5,
+          "specialStats": {
+            "knockback": 24.3
+          }
+        },
+        "mythic": {
+          "damage": 243.0,
+          "health": 7290.0,
+          "reload": 2.5,
+          "specialStats": {
+            "knockback": 72.9
+          }
+        },
+        "ultra": {
+          "damage": 729.0,
+          "health": 21870.0,
+          "reload": 2.5,
+          "specialStats": {
+            "knockback": 218.7
+          }
+        },
+        "super": {
+          "damage": 2187.0,
+          "health": 65610.0,
+          "reload": 2.5,
+          "specialStats": {
+            "knockback": 656.1
+          }
+        },
+        "unique": {
+          "damage": 6561.0,
+          "health": 196830.0,
+          "reload": 2.5,
+          "specialStats": {
+            "knockback": 1968.3
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "nazar": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": null,
+      "reload": 60.0,
+      "specialStats": {
+        "disableDamageCount": 3
+      },
+      "notes": "ダメージ無効化(3回で壊れて再リロード)、全レアリティ共通。reloadはCommon60s~Unique3.5sまで短縮",
+      "statsByRarity": {
+        "common": {
+          "reload": 60.0,
+          "specialStats": {
+            "disableDamageCount": 3
+          }
+        },
+        "unusual": {
+          "reload": 42.0,
+          "specialStats": {
+            "disableDamageCount": 9
+          }
+        },
+        "rare": {
+          "reload": 29.4,
+          "specialStats": {
+            "disableDamageCount": 27
+          }
+        },
+        "epic": {
+          "reload": 20.6,
+          "specialStats": {
+            "disableDamageCount": 81
+          }
+        },
+        "legendary": {
+          "reload": 14.4,
+          "specialStats": {
+            "disableDamageCount": 243
+          }
+        },
+        "mythic": {
+          "reload": 10.1,
+          "specialStats": {
+            "disableDamageCount": 729
+          }
+        },
+        "ultra": {
+          "reload": 7.1,
+          "specialStats": {
+            "disableDamageCount": 2187
+          }
+        },
+        "super": {
+          "reload": 4.9,
+          "specialStats": {
+            "disableDamageCount": 6561
+          }
+        },
+        "unique": {
+          "reload": 3.5,
+          "specialStats": {
+            "disableDamageCount": 19683
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "leaf": {
+      "baseRarity": "common",
+      "damage": 16.0,
+      "health": 12.0,
+      "reload": 1.8,
+      "specialStats": {
+        "healPerSecond": 1.0
+      },
+      "notes": "",
+      "statsByRarity": {
+        "common": {
+          "damage": 16.0,
+          "health": 12.0,
+          "reload": 1.8,
+          "specialStats": {
+            "healPerSecond": 1.0
+          }
+        },
+        "unusual": {
+          "damage": 48.0,
+          "health": 36.0,
+          "reload": 1.8,
+          "specialStats": {
+            "healPerSecond": 3.0
+          }
+        },
+        "rare": {
+          "damage": 144.0,
+          "health": 108.0,
+          "reload": 1.8,
+          "specialStats": {
+            "healPerSecond": 9.0
+          }
+        },
+        "epic": {
+          "damage": 432.0,
+          "health": 324.0,
+          "reload": 1.8,
+          "specialStats": {
+            "healPerSecond": 27.0
+          }
+        },
+        "legendary": {
+          "damage": 1296.0,
+          "health": 972.0,
+          "reload": 1.8,
+          "specialStats": {
+            "healPerSecond": 81.0
+          }
+        },
+        "mythic": {
+          "damage": 3888.0,
+          "health": 2916.0,
+          "reload": 1.8,
+          "specialStats": {
+            "healPerSecond": 243.0
+          }
+        },
+        "ultra": {
+          "damage": 11664.0,
+          "health": 8748.0,
+          "reload": 1.8,
+          "specialStats": {
+            "healPerSecond": 729.0
+          }
+        },
+        "super": {
+          "damage": 34992.0,
+          "health": 26244.0,
+          "reload": 1.8,
+          "specialStats": {
+            "healPerSecond": 2187.0
+          }
+        },
+        "unique": {
+          "damage": 104976.0,
+          "health": 78732.0,
+          "reload": 1.8,
+          "specialStats": {
+            "healPerSecond": 6561.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "yucca": {
+      "baseRarity": "common",
+      "damage": 5.0,
+      "health": 10.0,
+      "reload": 2.5,
+      "specialStats": {
+        "healPerSecond": 2.0
+      },
+      "notes": "防御状態でのみ回復発動",
+      "statsByRarity": {
+        "common": {
+          "damage": 5.0,
+          "health": 10.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 2.0
+          }
+        },
+        "unusual": {
+          "damage": 15.0,
+          "health": 30.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 6.0
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 90.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 18.0
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 270.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 54.0
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 810.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 162.0
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 2430.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 486.0
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 7290.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 1458.0
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 21870.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 4374.0
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 65610.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 13122.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "starfish": {
+      "baseRarity": "common",
+      "damage": 5.0,
+      "health": 7.0,
+      "reload": 1.5,
+      "specialStats": {
+        "healPerSecond": 2.3
+      },
+      "notes": "自身HP75%以下の時のみ回復",
+      "statsByRarity": {
+        "common": {
+          "damage": 5.0,
+          "health": 7.0,
+          "reload": 1.5,
+          "specialStats": {
+            "healPerSecond": 2.3
+          }
+        },
+        "unusual": {
+          "damage": 15.0,
+          "health": 21.0,
+          "reload": 1.5,
+          "specialStats": {
+            "healPerSecond": 6.9
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 63.0,
+          "reload": 1.5,
+          "specialStats": {
+            "healPerSecond": 20.7
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 189.0,
+          "reload": 1.5,
+          "specialStats": {
+            "healPerSecond": 62.1
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 567.0,
+          "reload": 1.5,
+          "specialStats": {
+            "healPerSecond": 186.3
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 1701.0,
+          "reload": 1.5,
+          "specialStats": {
+            "healPerSecond": 558.9
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 5103.0,
+          "reload": 1.5,
+          "specialStats": {
+            "healPerSecond": 1676.7
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 15309.0,
+          "reload": 1.5,
+          "specialStats": {
+            "healPerSecond": 5030.1
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 45927.0,
+          "reload": 1.5,
+          "specialStats": {
+            "healPerSecond": 15090.3
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "dahlia": {
+      "baseRarity": "unusual",
+      "damage": 5.0,
+      "health": 5.0,
+      "reload": "1.5s + 1.5s",
+      "specialStats": {
+        "heal": 11.3
+      },
+      "notes": "Unusualからのみ存在。全レアリティ3粒、healは3粒合計・ダメージは1粒分表記",
+      "statsByRarity": {
+        "unusual": {
+          "damage": 5.0,
+          "health": 5.0,
+          "specialStats": {
+            "heal": 11.3
+          }
+        },
+        "rare": {
+          "damage": 15.0,
+          "health": 15.0,
+          "specialStats": {
+            "heal": 33.9
+          }
+        },
+        "epic": {
+          "damage": 45.0,
+          "health": 45.0,
+          "specialStats": {
+            "heal": 101.7
+          }
+        },
+        "legendary": {
+          "damage": 135.0,
+          "health": 135.0,
+          "specialStats": {
+            "heal": 305.1
+          }
+        },
+        "mythic": {
+          "damage": 405.0,
+          "health": 405.0,
+          "specialStats": {
+            "heal": 915.3
+          }
+        },
+        "ultra": {
+          "damage": 1215.0,
+          "health": 1215.0,
+          "specialStats": {
+            "heal": 2745.9
+          }
+        },
+        "super": {
+          "damage": 3645.0,
+          "health": 3645.0,
+          "specialStats": {
+            "heal": 8237.7
+          }
+        },
+        "unique": {
+          "damage": 10935.0,
+          "health": 10935.0,
+          "specialStats": {
+            "heal": 24713.1
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "fang": {
+      "baseRarity": "common",
+      "damage": 15.0,
+      "health": 15.0,
+      "reload": 3.5,
+      "specialStats": {
+        "damageToHeal": "35.0%"
+      },
+      "notes": "与えたダメージの35%を回復(命中必須)。全レアリティ共通",
+      "statsByRarity": {
+        "common": {
+          "damage": 15.0,
+          "health": 15.0,
+          "reload": 3.5,
+          "specialStats": {
+            "damageToHeal": "35.0%"
+          }
+        },
+        "unusual": {
+          "damage": 45.0,
+          "health": 45.0,
+          "reload": 3.5,
+          "specialStats": {
+            "damageToHeal": "35.0%"
+          }
+        },
+        "rare": {
+          "damage": 135.0,
+          "health": 135.0,
+          "reload": 3.5,
+          "specialStats": {
+            "damageToHeal": "35.0%"
+          }
+        },
+        "epic": {
+          "damage": 405.0,
+          "health": 405.0,
+          "reload": 3.5,
+          "specialStats": {
+            "damageToHeal": "35.0%"
+          }
+        },
+        "legendary": {
+          "damage": 1215.0,
+          "health": 1215.0,
+          "reload": 3.5,
+          "specialStats": {
+            "damageToHeal": "35.0%"
+          }
+        },
+        "mythic": {
+          "damage": 3645.0,
+          "health": 3645.0,
+          "reload": 3.5,
+          "specialStats": {
+            "damageToHeal": "35.0%"
+          }
+        },
+        "ultra": {
+          "damage": 10935.0,
+          "health": 10935.0,
+          "reload": 3.5,
+          "specialStats": {
+            "damageToHeal": "35.0%"
+          }
+        },
+        "super": {
+          "damage": 32805.0,
+          "health": 32805.0,
+          "reload": 3.5,
+          "specialStats": {
+            "damageToHeal": "35.0%"
+          }
+        },
+        "unique": {
+          "damage": 98415.0,
+          "health": 98415.0,
+          "reload": 3.5,
+          "specialStats": {
+            "damageToHeal": "35.0%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "totem": {
+      "baseRarity": "unusual",
+      "damage": 30.0,
+      "health": 30.0,
+      "reload": 2.5,
+      "specialStats": {
+        "healPerSecond": 3.0
+      },
+      "notes": "Unusualからのみ存在。モブ討伐ごとに10秒間回復効果、効果は積み重ね可(古いものから消滅)。自身の攻撃/召喚物での撃破が条件",
+      "statsByRarity": {
+        "unusual": {
+          "damage": 30.0,
+          "health": 30.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 3.0
+          }
+        },
+        "rare": {
+          "damage": 90.0,
+          "health": 90.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 9.0
+          }
+        },
+        "epic": {
+          "damage": 270.0,
+          "health": 270.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 27.0
+          }
+        },
+        "legendary": {
+          "damage": 810.0,
+          "health": 810.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 81.0
+          }
+        },
+        "mythic": {
+          "damage": 2430.0,
+          "health": 2430.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 243.0
+          }
+        },
+        "ultra": {
+          "damage": 7290.0,
+          "health": 7290.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 729.0
+          }
+        },
+        "super": {
+          "damage": 21870.0,
+          "health": 21870.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 2187.0
+          }
+        },
+        "unique": {
+          "damage": 65610.0,
+          "health": 65610.0,
+          "reload": 2.5,
+          "specialStats": {
+            "healPerSecond": 6561.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "yggdrasil": {
+      "baseRarity": "legendary",
+      "damage": 0,
+      "health": 810.0,
+      "reload": "20.0s + 0.5s",
+      "notes": "Legendaryからのみ存在。セカンドリロード終了時、近くの死んだ花を蘇生。reloadはLegendary20.0+0.5~Unique0.5+0.5まで短縮",
+      "statsByRarity": {
+        "legendary": {
+          "damage": 0,
+          "health": 810.0
+        },
+        "mythic": {
+          "damage": 0,
+          "health": 2430.0
+        },
+        "ultra": {
+          "damage": 0,
+          "health": 7290.0
+        },
+        "super": {
+          "damage": 0,
+          "health": 21870.0
+        },
+        "unique": {
+          "damage": 0,
+          "health": 65610.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "monstera": {
+      "baseRarity": "common",
+      "damage": 0,
+      "health": 6075.0,
+      "reload": "2.0s + 0.5s",
+      "specialStats": {
+        "healPerSecond": 121.5
+      },
+      "notes": "セカンドリロード終了状態で攻撃/防御状態で設置可、複数設置可、周囲プレイヤーも回復(当たり判定の10倍のエリア)。7秒で消滅",
+      "statsByRarity": {
+        "common": {
+          "damage": 0,
+          "health": 6075.0,
+          "specialStats": {
+            "healPerSecond": 121.5
+          }
+        },
+        "unusual": {
+          "damage": 0,
+          "health": 18225.0,
+          "specialStats": {
+            "healPerSecond": 364.5
+          }
+        },
+        "rare": {
+          "damage": 0,
+          "health": 54675.0,
+          "specialStats": {
+            "healPerSecond": 1093.5
+          }
+        },
+        "epic": {
+          "damage": 0,
+          "health": 164025.0,
+          "specialStats": {
+            "healPerSecond": 3280.5
+          }
+        },
+        "legendary": {
+          "damage": 0,
+          "health": 492075.0,
+          "specialStats": {
+            "healPerSecond": 9841.5
+          }
+        },
+        "mythic": {
+          "damage": 0,
+          "health": 1476225.0,
+          "specialStats": {
+            "healPerSecond": 29524.5
+          }
+        },
+        "ultra": {
+          "damage": 0,
+          "health": 4428675.0,
+          "specialStats": {
+            "healPerSecond": 88573.5
+          }
+        },
+        "super": {
+          "damage": 0,
+          "health": 13286025.0,
+          "specialStats": {
+            "healPerSecond": 265720.5
+          }
+        },
+        "unique": {
+          "damage": 0,
+          "health": 39858075.0,
+          "specialStats": {
+            "healPerSecond": 797161.5
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "peas": {
+      "baseRarity": "common",
+      "damage": 15.0,
+      "health": 5.0,
+      "reload": "1.5s + 0.5s",
+      "notes": "発射物系。全レアリティ4粒、ダメージは1粒分表記。セカンドリロード後、攻撃/防御状態で4方向十字に同時発射",
+      "statsByRarity": {
+        "common": {
+          "damage": 15.0,
+          "health": 5.0
+        },
+        "unusual": {
+          "damage": 45.0,
+          "health": 15.0
+        },
+        "rare": {
+          "damage": 135.0,
+          "health": 45.0
+        },
+        "epic": {
+          "damage": 405.0,
+          "health": 135.0
+        },
+        "legendary": {
+          "damage": 1215.0,
+          "health": 405.0
+        },
+        "mythic": {
+          "damage": 3645.0,
+          "health": 1215.0
+        },
+        "ultra": {
+          "damage": 10935.0,
+          "health": 3645.0
+        },
+        "super": {
+          "damage": 32805.0,
+          "health": 10935.0
+        },
+        "unique": {
+          "damage": 98415.0,
+          "health": 32805.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "grapes": {
+      "baseRarity": "common",
+      "damage": 3.0,
+      "health": 5.0,
+      "reload": "1.5s + 0.5s",
+      "specialStats": {
+        "poisonPerSecond": 35.7
+      },
+      "notes": "発射物系。全レアリティ4粒、ダメージは1粒分表記。4方向十字発射。毒ダメージは0.8秒持続",
+      "statsByRarity": {
+        "common": {
+          "damage": 3.0,
+          "health": 5.0,
+          "specialStats": {
+            "poisonPerSecond": 35.7
+          }
+        },
+        "unusual": {
+          "damage": 9.0,
+          "health": 15.0,
+          "specialStats": {
+            "poisonPerSecond": 107.1
+          }
+        },
+        "rare": {
+          "damage": 27.0,
+          "health": 45.0,
+          "specialStats": {
+            "poisonPerSecond": 321.3
+          }
+        },
+        "epic": {
+          "damage": 81.0,
+          "health": 135.0,
+          "specialStats": {
+            "poisonPerSecond": 963.9
+          }
+        },
+        "legendary": {
+          "damage": 243.0,
+          "health": 405.0,
+          "specialStats": {
+            "poisonPerSecond": 2891.7
+          }
+        },
+        "mythic": {
+          "damage": 729.0,
+          "health": 1215.0,
+          "specialStats": {
+            "poisonPerSecond": 8675.1
+          }
+        },
+        "ultra": {
+          "damage": 2187.0,
+          "health": 3645.0,
+          "specialStats": {
+            "poisonPerSecond": 26025.3
+          }
+        },
+        "super": {
+          "damage": 6561.0,
+          "health": 10935.0,
+          "specialStats": {
+            "poisonPerSecond": 78075.9
+          }
+        },
+        "unique": {
+          "damage": 19683.0,
+          "health": 32805.0,
+          "specialStats": {
+            "poisonPerSecond": 234227.7
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "carrot": {
+      "baseRarity": "common",
+      "damage": 20.0,
+      "health": 20.0,
+      "reload": "1.0s + 0.5s",
+      "notes": "発射物系。壁やモブ(HP0にならなければ)に反射して飛び回る。5秒で消滅",
+      "statsByRarity": {
+        "common": {
+          "damage": 20.0,
+          "health": 20.0
+        },
+        "unusual": {
+          "damage": 60.0,
+          "health": 60.0
+        },
+        "rare": {
+          "damage": 180.0,
+          "health": 180.0
+        },
+        "epic": {
+          "damage": 540.0,
+          "health": 540.0
+        },
+        "legendary": {
+          "damage": 1620.0,
+          "health": 1620.0
+        },
+        "mythic": {
+          "damage": 4860.0,
+          "health": 4860.0
+        },
+        "ultra": {
+          "damage": 14580.0,
+          "health": 14580.0
+        },
+        "super": {
+          "damage": 43740.0,
+          "health": 43740.0
+        },
+        "unique": {
+          "damage": 131220.0,
+          "health": 131220.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "missile": {
+      "baseRarity": "unusual",
+      "damage": 105.0,
+      "health": 6.0,
+      "reload": "1.5s + 0.5s",
+      "notes": "発射物系。Unusualからのみ存在",
+      "statsByRarity": {
+        "unusual": {
+          "damage": 105.0,
+          "health": 6.0
+        },
+        "rare": {
+          "damage": 315.0,
+          "health": 18.0
+        },
+        "epic": {
+          "damage": 945.0,
+          "health": 54.0
+        },
+        "legendary": {
+          "damage": 2835.0,
+          "health": 162.0
+        },
+        "mythic": {
+          "damage": 8505.0,
+          "health": 486.0
+        },
+        "ultra": {
+          "damage": 25515.0,
+          "health": 1458.0
+        },
+        "super": {
+          "damage": 76545.0,
+          "health": 4374.0
+        },
+        "unique": {
+          "damage": 229635.0,
+          "health": 13122.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "mecha_missile": {
+      "baseRarity": null,
+      "notes": "未定。本来はmecha antennaeとの組み合わせでホーミングだが、属性側でホーミングが可能になったため別システムを検討中。検討した案: (A)ホーミング廃止し直進高威力弾にする(有力候補)、(B)Antennae併用でダメージ/発射間隔とのトレードオフでホーミング化、(C)RoR2のVoidアイテムのような「装備で汚染変身」システム。結論は保留中、一旦(A)のシンプル案が濃厚"
+    },
+    "cutter": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": null,
+      "reload": null,
+      "specialStats": {
+        "flowerBodyDamage": 27.0
+      },
+      "notes": "レアリティ倍率3倍、スタック不可。1つのみ装備可。装備中は花本体にまとい、軌道には出ない",
+      "statsByRarity": {
+        "common": {
+          "specialStats": {
+            "flowerBodyDamage": 27.0
+          }
+        },
+        "unusual": {
+          "specialStats": {
+            "flowerBodyDamage": 81.0
+          }
+        },
+        "rare": {
+          "specialStats": {
+            "flowerBodyDamage": 243.0
+          }
+        },
+        "epic": {
+          "specialStats": {
+            "flowerBodyDamage": 729.0
+          }
+        },
+        "legendary": {
+          "specialStats": {
+            "flowerBodyDamage": 2187.0
+          }
+        },
+        "mythic": {
+          "specialStats": {
+            "flowerBodyDamage": 6561.0
+          }
+        },
+        "ultra": {
+          "specialStats": {
+            "flowerBodyDamage": 19683.0
+          }
+        },
+        "super": {
+          "specialStats": {
+            "flowerBodyDamage": 59049.0
+          }
+        },
+        "unique": {
+          "specialStats": {
+            "flowerBodyDamage": 177147.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "air": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": null,
+      "reload": null,
+      "specialStats": {
+        "flowerRadius": 8.0
+      },
+      "notes": "花が大きくなる、スタック可。レアリティ倍率は2倍",
+      "statsByRarity": {
+        "common": {
+          "specialStats": {
+            "flowerRadius": 8.0
+          }
+        },
+        "unusual": {
+          "specialStats": {
+            "flowerRadius": 16.0
+          }
+        },
+        "rare": {
+          "specialStats": {
+            "flowerRadius": 32.0
+          }
+        },
+        "epic": {
+          "specialStats": {
+            "flowerRadius": 64.0
+          }
+        },
+        "legendary": {
+          "specialStats": {
+            "flowerRadius": 128.0
+          }
+        },
+        "mythic": {
+          "specialStats": {
+            "flowerRadius": 256.0
+          }
+        },
+        "ultra": {
+          "specialStats": {
+            "flowerRadius": 512.0
+          }
+        },
+        "super": {
+          "specialStats": {
+            "flowerRadius": 1024.0
+          }
+        },
+        "unique": {
+          "specialStats": {
+            "flowerRadius": 2048.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "disc": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": null,
+      "reload": null,
+      "specialStats": {
+        "reduceDamage": "9.0%"
+      },
+      "notes": "接触ダメージのみ軽減(発射物には無効)。Common9.0%~Unique57.2%。装備中は花にまとい、軌道には出ない",
+      "statsByRarity": {
+        "common": {
+          "specialStats": {
+            "reduceDamage": "9.0%"
+          }
+        },
+        "unusual": {
+          "specialStats": {
+            "reduceDamage": "9.0%"
+          }
+        },
+        "rare": {
+          "specialStats": {
+            "reduceDamage": "9.0%"
+          }
+        },
+        "epic": {
+          "specialStats": {
+            "reduceDamage": "9.0%"
+          }
+        },
+        "legendary": {
+          "specialStats": {
+            "reduceDamage": "9.0%"
+          }
+        },
+        "mythic": {
+          "specialStats": {
+            "reduceDamage": "9.0%"
+          }
+        },
+        "ultra": {
+          "specialStats": {
+            "reduceDamage": "9.0%"
+          }
+        },
+        "super": {
+          "specialStats": {
+            "reduceDamage": "9.0%"
+          }
+        },
+        "unique": {
+          "specialStats": {
+            "reduceDamage": "9.0%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "root": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": null,
+      "reload": 5.0,
+      "specialStats": {
+        "flowerArmor": 2.5
+      },
+      "notes": "1秒ごとにアーマースタック増加、被弾で1スタック消費。ダメージ軽減はroot→discの順で適用",
+      "statsByRarity": {
+        "common": {
+          "reload": 5.0,
+          "specialStats": {
+            "flowerArmor": 2.5
+          }
+        },
+        "unusual": {
+          "reload": 5.0,
+          "specialStats": {
+            "flowerArmor": 7.5
+          }
+        },
+        "rare": {
+          "reload": 5.0,
+          "specialStats": {
+            "flowerArmor": 22.5
+          }
+        },
+        "epic": {
+          "reload": 5.0,
+          "specialStats": {
+            "flowerArmor": 67.5
+          }
+        },
+        "legendary": {
+          "reload": 5.0,
+          "specialStats": {
+            "flowerArmor": 202.5
+          }
+        },
+        "mythic": {
+          "reload": 5.0,
+          "specialStats": {
+            "flowerArmor": 607.5
+          }
+        },
+        "ultra": {
+          "reload": 5.0,
+          "specialStats": {
+            "flowerArmor": 1822.5
+          }
+        },
+        "super": {
+          "reload": 5.0,
+          "specialStats": {
+            "flowerArmor": 5467.5
+          }
+        },
+        "unique": {
+          "reload": 5.0,
+          "specialStats": {
+            "flowerArmor": 16402.5
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "shovel": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": null,
+      "reload": "15.0s + 2.0s",
+      "notes": "セカンドリロード後、防御状態で2秒間潜れる(モブから検知不可、ペタル使用不可、移動は可能)。reloadはCommon15.0+2.0~Unique2.0+2.0まで短縮",
+      "statsByRarity": {
+        "common": {
+          "reload": "15.0s + 2.0s"
+        },
+        "unusual": {
+          "reload": "13.4s + 2.0s"
+        },
+        "rare": {
+          "reload": "11.8s + 2.0s"
+        },
+        "epic": {
+          "reload": "10.1s + 2.0s"
+        },
+        "legendary": {
+          "reload": "8.5s + 2.0s"
+        },
+        "mythic": {
+          "reload": "6.9s + 2.0s"
+        },
+        "ultra": {
+          "reload": "5.2s + 2.0s"
+        },
+        "super": {
+          "reload": "3.6s + 2.0s"
+        },
+        "unique": {
+          "reload": "2.0s + 2.0s"
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "sponge": {
+      "baseRarity": "unusual",
+      "damage": null,
+      "health": null,
+      "reload": 2.5,
+      "specialStats": {
+        "periodSeconds": 6.0
+      },
+      "notes": "Unusualからのみ存在。被ダメージを秒数分散して受ける(cottonがあれば先にcottonが吸収、spongeの分散分もcottonで吸収可)。当たり判定なし、壊れない(しまうと壊れる判定で一気に受ける)。periodはUnusual6.0s~Unique27.0s",
+      "statsByRarity": {
+        "unusual": {
+          "reload": 2.5,
+          "specialStats": {
+            "periodSeconds": 6.0
+          }
+        },
+        "rare": {
+          "reload": 2.5,
+          "specialStats": {
+            "periodSeconds": 18.0
+          }
+        },
+        "epic": {
+          "reload": 2.5,
+          "specialStats": {
+            "periodSeconds": 54.0
+          }
+        },
+        "legendary": {
+          "reload": 2.5,
+          "specialStats": {
+            "periodSeconds": 162.0
+          }
+        },
+        "mythic": {
+          "reload": 2.5,
+          "specialStats": {
+            "periodSeconds": 486.0
+          }
+        },
+        "ultra": {
+          "reload": 2.5,
+          "specialStats": {
+            "periodSeconds": 1458.0
+          }
+        },
+        "super": {
+          "reload": 2.5,
+          "specialStats": {
+            "periodSeconds": 4374.0
+          }
+        },
+        "unique": {
+          "reload": 2.5,
+          "specialStats": {
+            "periodSeconds": 13122.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "relic": {
+      "baseRarity": "unusual",
+      "damage": null,
+      "health": null,
+      "reload": null,
+      "specialStats": {
+        "flowerHealthBuff": "20.0%"
+      },
+      "notes": "Unusualからのみ存在。スタック不可、1つのみ装備可。近くの装備者同士でダメージ共有(cactus/soil等の固定値増加も反映)。装備者はやや橙色になる。ant egg併用でantもダメージ共有。軌道に出ない",
+      "statsByRarity": {
+        "unusual": {
+          "specialStats": {
+            "flowerHealthBuff": "20.0%"
+          }
+        },
+        "rare": {
+          "specialStats": {
+            "flowerHealthBuff": "20.0%"
+          }
+        },
+        "epic": {
+          "specialStats": {
+            "flowerHealthBuff": "20.0%"
+          }
+        },
+        "legendary": {
+          "specialStats": {
+            "flowerHealthBuff": "20.0%"
+          }
+        },
+        "mythic": {
+          "specialStats": {
+            "flowerHealthBuff": "20.0%"
+          }
+        },
+        "ultra": {
+          "specialStats": {
+            "flowerHealthBuff": "20.0%"
+          }
+        },
+        "super": {
+          "specialStats": {
+            "flowerHealthBuff": "20.0%"
+          }
+        },
+        "unique": {
+          "specialStats": {
+            "flowerHealthBuff": "20.0%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "antennae": {
+      "baseRarity": "rare",
+      "damage": null,
+      "health": null,
+      "reload": null,
+      "specialStats": {
+        "vision": "25.0%"
+      },
+      "notes": "Rareからのみ存在。視野拡張、スタック不可。Rare25%~Unique900%。軌道に出ない、花が身にまとう",
+      "statsByRarity": {
+        "rare": {
+          "specialStats": {
+            "vision": "25%"
+          }
+        },
+        "epic": {
+          "specialStats": {
+            "vision": "33.3%"
+          }
+        },
+        "legendary": {
+          "specialStats": {
+            "vision": "42.9%"
+          }
+        },
+        "mythic": {
+          "specialStats": {
+            "vision": "100.0%"
+          }
+        },
+        "ultra": {
+          "specialStats": {
+            "vision": "185.7%"
+          }
+        },
+        "super": {
+          "specialStats": {
+            "vision": "400.0%"
+          }
+        },
+        "unique": {
+          "specialStats": {
+            "vision": "900.0%"
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "bandage": {
+      "baseRarity": null,
+      "notes": "性能未定。本家は不死身化仕様だが強すぎてドロップとの兼ね合いで産廃化した経緯あり"
+    },
+    "third_eye": {
+      "baseRarity": "legendary",
+      "damage": null,
+      "health": null,
+      "reload": null,
+      "specialStats": {
+        "range": 50.0
+      },
+      "notes": "Legendaryからのみ存在。攻撃状態の軌道の広さを拡張。軌道に出ない。Legendary50.0~Unique340.0",
+      "statsByRarity": {
+        "legendary": {
+          "specialStats": {
+            "range": 50.0
+          }
+        },
+        "mythic": {
+          "specialStats": {
+            "range": 150.0
+          }
+        },
+        "ultra": {
+          "specialStats": {
+            "range": 450.0
+          }
+        },
+        "super": {
+          "specialStats": {
+            "range": 1350.0
+          }
+        },
+        "unique": {
+          "specialStats": {
+            "range": 4050.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "corruption": {
+      "baseRarity": "super",
+      "notes": "装備するとgambler(corruptionドロップモブ)の見た目になる。リスポーンまで外せない、死亡で消滅の使い切り。Superからのみ存在。装備中にbeetle egg使用でhel beetleが出現",
+      "statsByRarity": {
+        "super": {},
+        "unique": {}
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "ankh": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": 10.0,
+      "reload": "256.0s + 0.5s",
+      "notes": "セカンドリロード後、攻撃/防御状態でその場に設置可。外す/壊されるとその場所に戻る。別マップ移動で自然消滅。reloadはCommon256.0+0.5~Unique1.0+0.5まで短縮",
+      "statsByRarity": {
+        "common": {
+          "health": 10.0,
+          "reload": "256.0s + 0.5s"
+        },
+        "unusual": {
+          "health": 30.0,
+          "reload": "128.0s + 0.5s"
+        },
+        "rare": {
+          "health": 90.0,
+          "reload": "64.0s + 0.5s"
+        },
+        "epic": {
+          "health": 270.0,
+          "reload": "32.0s + 0.5s"
+        },
+        "legendary": {
+          "health": 810.0,
+          "reload": "16.0s + 0.5s"
+        },
+        "mythic": {
+          "health": 2430.0,
+          "reload": "8.0s + 0.5s"
+        },
+        "ultra": {
+          "health": 7290.0,
+          "reload": "4.0s + 0.5s"
+        },
+        "super": {
+          "health": 21870.0,
+          "reload": "2.0s + 0.5s"
+        },
+        "unique": {
+          "health": 65610.0,
+          "reload": "1.0s + 0.5s"
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "web": {
+      "baseRarity": "unusual",
+      "damage": 15.0,
+      "health": 15.0,
+      "reload": "3.0s + 0.5s",
+      "specialStats": {
+        "webRadius": 60.0
+      },
+      "notes": "Unusualからのみ存在。セカンドリロード後、攻撃/防御状態で設置(10秒で消滅)。大きさはレアリティで変化、高レアほど静止能力が高い。触れたモブを鈍足化(詳細未定)",
+      "statsByRarity": {
+        "unusual": {
+          "damage": 15.0,
+          "health": 15.0,
+          "specialStats": {
+            "webRadius": 60.0
+          }
+        },
+        "rare": {
+          "damage": 45.0,
+          "health": 45.0,
+          "specialStats": {
+            "webRadius": 180.0
+          }
+        },
+        "epic": {
+          "damage": 135.0,
+          "health": 135.0,
+          "specialStats": {
+            "webRadius": 540.0
+          }
+        },
+        "legendary": {
+          "damage": 405.0,
+          "health": 405.0,
+          "specialStats": {
+            "webRadius": 1620.0
+          }
+        },
+        "mythic": {
+          "damage": 1215.0,
+          "health": 1215.0,
+          "specialStats": {
+            "webRadius": 4860.0
+          }
+        },
+        "ultra": {
+          "damage": 3645.0,
+          "health": 3645.0,
+          "specialStats": {
+            "webRadius": 14580.0
+          }
+        },
+        "super": {
+          "damage": 10935.0,
+          "health": 10935.0,
+          "specialStats": {
+            "webRadius": 43740.0
+          }
+        },
+        "unique": {
+          "damage": 32805.0,
+          "health": 32805.0,
+          "specialStats": {
+            "webRadius": 131220.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "pollen": {
+      "baseRarity": "unusual",
+      "damage": 57.0,
+      "health": 15.0,
+      "reload": "1.0s + 0.5s",
+      "notes": "Unusualからのみ存在。セカンドリロード後、攻撃/防御状態で設置(8秒で消滅、複数設置可)。Unusual1粒、Rare2粒、Epic~Unique3粒",
+      "statsByRarity": {
+        "unusual": {
+          "damage": 57.0,
+          "health": 15.0
+        },
+        "rare": {
+          "damage": 171.0,
+          "health": 45.0
+        },
+        "epic": {
+          "damage": 513.0,
+          "health": 135.0
+        },
+        "legendary": {
+          "damage": 1539.0,
+          "health": 405.0
+        },
+        "mythic": {
+          "damage": 4617.0,
+          "health": 1215.0
+        },
+        "ultra": {
+          "damage": 13851.0,
+          "health": 3645.0
+        },
+        "super": {
+          "damage": 41553.0,
+          "health": 10935.0
+        },
+        "unique": {
+          "damage": 124659.0,
+          "health": 32805.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "honey": {
+      "baseRarity": "rare",
+      "damage": null,
+      "health": 450.0,
+      "reload": "2.0s + 0.5s",
+      "notes": "Rareからのみ存在。セカンドリロード後、攻撃/防御状態で設置、敵のターゲットを取る。壊されるまで再リロードしない(1ペタルにつき1個のみ設置可)",
+      "statsByRarity": {
+        "rare": {
+          "health": 450.0
+        },
+        "epic": {
+          "health": 1350.0
+        },
+        "legendary": {
+          "health": 4050.0
+        },
+        "mythic": {
+          "health": 12150.0
+        },
+        "ultra": {
+          "health": 36450.0
+        },
+        "super": {
+          "health": 109350.0
+        },
+        "unique": {
+          "health": 328050.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "uranium": {
+      "baseRarity": "rare",
+      "damage": null,
+      "health": 675.0,
+      "reload": "2.5s + 1.5s",
+      "specialStats": {
+        "poisonPerSecond": 450.0
+      },
+      "notes": "Rareからのみ存在。設置型、自身も毒ダメージを受ける(複数装備でも増加なし)。5秒で消滅。範囲は当たり判定の20倍",
+      "statsByRarity": {
+        "rare": {
+          "health": 675.0,
+          "specialStats": {
+            "poisonPerSecond": 450.0
+          }
+        },
+        "epic": {
+          "health": 2025.0,
+          "specialStats": {
+            "poisonPerSecond": 1350.0
+          }
+        },
+        "legendary": {
+          "health": 6075.0,
+          "specialStats": {
+            "poisonPerSecond": 4050.0
+          }
+        },
+        "mythic": {
+          "health": 18225.0,
+          "specialStats": {
+            "poisonPerSecond": 12150.0
+          }
+        },
+        "ultra": {
+          "health": 54675.0,
+          "specialStats": {
+            "poisonPerSecond": 36450.0
+          }
+        },
+        "super": {
+          "health": 164025.0,
+          "specialStats": {
+            "poisonPerSecond": 109350.0
+          }
+        },
+        "unique": {
+          "health": 492075.0,
+          "specialStats": {
+            "poisonPerSecond": 328050.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "wax": {
+      "baseRarity": "rare",
+      "damage": null,
+      "health": 9000.0,
+      "reload": 15.0,
+      "specialStats": {
+        "waxRadius": 90.0
+      },
+      "notes": "Rareからのみ存在。1つのみ装備可。waxRadiusはRare90.0からレアリティごとに+30.0、Uniqueで270.0",
+      "statsByRarity": {
+        "rare": {
+          "health": 9000.0,
+          "reload": 15.0,
+          "specialStats": {
+            "waxRadius": 90.0
+          }
+        },
+        "epic": {
+          "health": 27000.0,
+          "reload": 15.0,
+          "specialStats": {
+            "waxRadius": 120.0
+          }
+        },
+        "legendary": {
+          "health": 81000.0,
+          "reload": 15.0,
+          "specialStats": {
+            "waxRadius": 150.0
+          }
+        },
+        "mythic": {
+          "health": 243000.0,
+          "reload": 15.0,
+          "specialStats": {
+            "waxRadius": 180.0
+          }
+        },
+        "ultra": {
+          "health": 729000.0,
+          "reload": 15.0,
+          "specialStats": {
+            "waxRadius": 210.0
+          }
+        },
+        "super": {
+          "health": 2187000.0,
+          "reload": 15.0,
+          "specialStats": {
+            "waxRadius": 240.0
+          }
+        },
+        "unique": {
+          "health": 6561000.0,
+          "reload": 15.0,
+          "specialStats": {
+            "waxRadius": 270.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "square": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": null,
+      "reload": 1.0,
+      "notes": "召喚ペタル。装備している自分自身と同じレアリティのsquareモブを1体召喚する。reloadは全レアリティ共通で1.0秒",
+      "availableRarities": [
+        "common",
+        "unusual",
+        "rare",
+        "epic",
+        "legendary",
+        "mythic",
+        "ultra",
+        "super",
+        "unique"
+      ],
+      "statsByRarity": {
+        "common": {
+          "reload": 1.0,
+          "specialStats": {
+            "summonedMobRarity": "common"
+          }
+        },
+        "unusual": {
+          "reload": 1.0,
+          "specialStats": {
+            "summonedMobRarity": "unusual"
+          }
+        },
+        "rare": {
+          "reload": 1.0,
+          "specialStats": {
+            "summonedMobRarity": "rare"
+          }
+        },
+        "epic": {
+          "reload": 1.0,
+          "specialStats": {
+            "summonedMobRarity": "epic"
+          }
+        },
+        "legendary": {
+          "reload": 1.0,
+          "specialStats": {
+            "summonedMobRarity": "legendary"
+          }
+        },
+        "mythic": {
+          "reload": 1.0,
+          "specialStats": {
+            "summonedMobRarity": "mythic"
+          }
+        },
+        "ultra": {
+          "reload": 1.0,
+          "specialStats": {
+            "summonedMobRarity": "ultra"
+          }
+        },
+        "super": {
+          "reload": 1.0,
+          "specialStats": {
+            "summonedMobRarity": "super"
+          }
+        },
+        "unique": {
+          "reload": 1.0,
+          "specialStats": {
+            "summonedMobRarity": "unique"
+          }
+        }
+      }
+    },
+    "ant_egg": {
+      "baseRarity": "common",
+      "reload": 10.0,
+      "notes": "召喚ペタル。soldier ant x4召喚。reloadは本家実測値に更新済み(Common~Ultra)。Superのみ現設計(高速mythic)と本家仕様(長リロードultra)を右クリックで切替可能",
+      "statsByRarity": {
+        "common": {
+          "reload": 31.0
+        },
+        "unusual": {
+          "reload": 39.0
+        },
+        "rare": {
+          "reload": 3.4444
+        },
+        "epic": {
+          "reload": 4.3333
+        },
+        "legendary": {
+          "reload": 6.1111
+        },
+        "mythic": {
+          "reload": 16.7778
+        },
+        "ultra": {
+          "reload": 34.5556
+        },
+        "super": {
+          "reload": 141.2229,
+          "reload_variantA_fastMythic": "2.0s + 1.5s",
+          "reload_variantB_official": 141.2229
+        },
+        "unique": {
+          "reload": 10.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)",
+      "reloadMode": {
+        "default": "本家仕様(long reload ultra型)",
+        "toggleable": "スロット内で右クリックすることで、Super個体のみ「現設計(高速でmythicを出す)」と「本家仕様(長リロードでultraを出す)」を切り替え可能",
+        "note": "Super以外(Common~Ultra)は全て本家の実測値に統一する。以前の適当な仮値は破棄"
+      }
+    },
+    "beetle_egg": {
+      "baseRarity": "common",
+      "reload": 5.0,
+      "notes": "召喚ペタル。beetle x1召喚。reloadは本家実測値に更新済み(Common~Ultra)。Superのみ現設計(高速mythic)と本家仕様(長リロードultra)を右クリックで切替可能",
+      "statsByRarity": {
+        "common": {
+          "reload": 18.0
+        },
+        "unusual": {
+          "reload": 22.75
+        },
+        "rare": {
+          "reload": 27.5
+        },
+        "epic": {
+          "reload": 37.0
+        },
+        "legendary": {
+          "reload": 3.2222
+        },
+        "mythic": {
+          "reload": 9.5556
+        },
+        "ultra": {
+          "reload": 20.1111
+        },
+        "super": {
+          "reload": 83.4444,
+          "reload_variantA_fastMythic": "1.0s + 1.5s",
+          "reload_variantB_official": 83.4444
+        },
+        "unique": {
+          "reload": 5.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)",
+      "reloadMode": {
+        "default": "本家仕様(long reload ultra型)",
+        "toggleable": "スロット内で右クリックすることで、Super個体のみ「現設計(高速でmythicを出す)」と「本家仕様(長リロードでultraを出す)」を切り替え可能",
+        "note": "Super以外(Common~Ultra)は全て本家の実測値に統一する。以前の適当な仮値は破棄"
+      }
+    },
+    "magic_egg": {
+      "baseRarity": null,
+      "notes": "実装予定"
+    },
+    "magic_stick": {
+      "baseRarity": null,
+      "notes": "詳細未記入"
+    },
+    "stick": {
+      "baseRarity": "epic",
+      "reload": "0.5s + 10.0s",
+      "notes": "召喚ペタル。Epicからのみ存在。sandstormを召喚(最大2体)。reloadは本家実測値に更新済み(Epic~Ultra)。Superのみ現設計と本家仕様を右クリックで切替可能",
+      "statsByRarity": {
+        "epic": {
+          "reload": "4.0s + 2.5s"
+        },
+        "legendary": {
+          "reload": "4.0s + 3.666666504s"
+        },
+        "mythic": {
+          "reload": "4.0s + 10.666666016s"
+        },
+        "ultra": {
+          "reload": "4.0s + 22.333332031s"
+        },
+        "super": {
+          "reload": "4.0s + 92.333328125s",
+          "reload_variantA_fastMythic": "1.5s + 1.0s"
+        },
+        "unique": {}
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)",
+      "reloadMode": {
+        "default": "本家仕様",
+        "toggleable": "スロット内で右クリックすることで、Super個体のみ現設計と本家仕様を切り替え可能(Ant Egg/Beetle Eggと同様の方針)",
+        "note": "Epic~Ultraは本家実測値に統一"
+      }
+    },
+    "pharaohs_crown": {
+      "baseRarity": "unique",
+      "reload": 1.0,
+      "notes": "Uniqueのみ存在。mythic mummy beetleを周囲に次々召喚(shovel演出と同じ地中から出現)。HPはスポーン時0、持続時間のみ活動",
+      "statsByRarity": {
+        "unique": {
+          "reload": 1.0
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "splitter": {
+      "baseRarity": "super",
+      "specialStats": {
+        "alterEgo": 1
+      },
+      "notes": "Superからのみ存在。自身の分身を召喚(動かない)。Rキーでスロット入れ替えにより分身を操作可能。距離が離れると吸引力で近づく。運営配布限定。alterEgoはSuper1、Unique3",
+      "statsByRarity": {
+        "super": {
+          "specialStats": {
+            "alterEgo": 1
+          }
+        },
+        "unique": {
+          "specialStats": {
+            "alterEgo": 3
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "orb": {
+      "baseRarity": "common",
+      "damage": null,
+      "health": 25.0,
+      "reload": "2.5s + 1.5s",
+      "specialStats": {
+        "mana": 8.3
+      },
+      "notes": "マナを貯める。装備中の討伐でmagic petalがあればそれをドロップ(orbのレアリティ以下まで)。マナ回復量はレアリティごとに2倍",
+      "statsByRarity": {
+        "common": {
+          "health": 25.0,
+          "specialStats": {
+            "mana": 8.3
+          }
+        },
+        "unusual": {
+          "health": 75.0,
+          "specialStats": {
+            "mana": 24.9
+          }
+        },
+        "rare": {
+          "health": 225.0,
+          "specialStats": {
+            "mana": 74.7
+          }
+        },
+        "epic": {
+          "health": 675.0,
+          "specialStats": {
+            "mana": 224.1
+          }
+        },
+        "legendary": {
+          "health": 2025.0,
+          "specialStats": {
+            "mana": 672.3
+          }
+        },
+        "mythic": {
+          "health": 6075.0,
+          "specialStats": {
+            "mana": 2016.9
+          }
+        },
+        "ultra": {
+          "health": 18225.0,
+          "specialStats": {
+            "mana": 6050.7
+          }
+        },
+        "super": {
+          "health": 54675.0,
+          "specialStats": {
+            "mana": 18152.1
+          }
+        },
+        "unique": {
+          "health": 164025.0,
+          "specialStats": {
+            "mana": 54456.3
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "magic_leaf": {
+      "baseRarity": null,
+      "notes": "詳細未記入"
+    },
+    "magic_bubble": {
+      "baseRarity": "common",
+      "reload": "2.0s + 0.7s",
+      "specialStats": {
+        "manaCost": 5.0
+      },
+      "notes": "リロード開始にマナ消費。通常のbubbleと違い命中しても壊れない。防御状態で破裂させるとプレイヤーの向いている方向へ進む",
+      "statsByRarity": {
+        "common": {
+          "specialStats": {
+            "manaCost": 5.0
+          }
+        },
+        "unusual": {
+          "specialStats": {
+            "manaCost": 15.0
+          }
+        },
+        "rare": {
+          "specialStats": {
+            "manaCost": 45.0
+          }
+        },
+        "epic": {
+          "specialStats": {
+            "manaCost": 135.0
+          }
+        },
+        "legendary": {
+          "specialStats": {
+            "manaCost": 405.0
+          }
+        },
+        "mythic": {
+          "specialStats": {
+            "manaCost": 1215.0
+          }
+        },
+        "ultra": {
+          "specialStats": {
+            "manaCost": 3645.0
+          }
+        },
+        "super": {
+          "specialStats": {
+            "manaCost": 10935.0
+          }
+        },
+        "unique": {
+          "specialStats": {
+            "manaCost": 32805.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "magic_compass": {
+      "baseRarity": null,
+      "notes": "実装予定(zorrのcompass同等)"
+    },
+    "magic_rubber": {
+      "baseRarity": null,
+      "notes": "実装予定"
+    },
+    "magic_antennae": {
+      "baseRarity": null,
+      "notes": "実装予定(zorrのantennae同等)"
+    },
+    "magic_chromosome": {
+      "baseRarity": null,
+      "notes": "実装予定"
+    },
+    "magic_cactus": {
+      "baseRarity": "common",
+      "damage": 7.0,
+      "health": 15.0,
+      "reload": 1.0,
+      "specialStats": {
+        "extraMana": 115.5
+      },
+      "notes": "体力ではなくマナ最大値を増加。レアリティ倍率2倍(Uniqueで29568.0)",
+      "statsByRarity": {
+        "common": {
+          "damage": 7.0,
+          "health": 15.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraMana": 115.5
+          }
+        },
+        "unusual": {
+          "damage": 21.0,
+          "health": 45.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraMana": 231.0
+          }
+        },
+        "rare": {
+          "damage": 63.0,
+          "health": 135.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraMana": 462.0
+          }
+        },
+        "epic": {
+          "damage": 189.0,
+          "health": 405.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraMana": 924.0
+          }
+        },
+        "legendary": {
+          "damage": 567.0,
+          "health": 1215.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraMana": 1848.0
+          }
+        },
+        "mythic": {
+          "damage": 1701.0,
+          "health": 3645.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraMana": 3696.0
+          }
+        },
+        "ultra": {
+          "damage": 5103.0,
+          "health": 10935.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraMana": 7392.0
+          }
+        },
+        "super": {
+          "damage": 15309.0,
+          "health": 32805.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraMana": 14784.0
+          }
+        },
+        "unique": {
+          "damage": 45927.0,
+          "health": 98415.0,
+          "reload": 1.0,
+          "specialStats": {
+            "extraMana": 29568.0
+          }
+        }
+      },
+      "scalingNote": "damage/healthは基本×3倍則で自動計算。reloadと一部specialStatsは、notesに個別テーブルが明記されている場合そちらが正が優先(このstatsByRarityの値は簡易自動計算であり、例外ペタルは要手動修正)"
+    },
+    "magic_dice": {
+      "baseRarity": null,
+      "notes": "実装予定"
+    },
+    "opal": {
+      "baseRarity": null,
+      "notes": "実装予定"
+    },
+    "magic_opal": {
+      "baseRarity": null,
+      "notes": "実装予定"
+    },
+    "relativity": {
+      "baseRarity": null,
+      "notes": "実装予定"
+    },
+    "magic_relativity": {
+      "baseRarity": null,
+      "notes": "実装予定"
+    }
+  }
+}

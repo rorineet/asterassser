@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="6.3099999mm"
+   height="6.3099999mm"
+   viewBox="0 0 6.3099999 6.3099999"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm" />
+  <defs
+     id="defs1">
+    <clipPath
+       id="nqeXUfFqMymW">
+      <path
+         fill="none"
+         stroke="none"
+         d="m 958.19998,461.25 a 1.35,2.6999999 0 1 1 -10e-6,-0.003"
+         id="path2" />
+    </clipPath>
+    <clipPath
+       id="CdcdPlKkELlH">
+      <path
+         fill="none"
+         stroke="none"
+         d="m 964.50002,461.25 a 1.35,2.6999999 0 1 1 0,-0.003"
+         id="path3" />
+    </clipPath>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g9172"
+       transform="matrix(0.26458333,0,0,0.26458333,-250.84484,-119.48029)">
+      <path
+         fill="#cfbb50"
+         stroke="none"
+         paint-order="stroke fill markers"
+         d="m 971.925,463.5 a 11.925,11.925 0 1 1 -10e-6,-0.0119"
+         id="path252" />
+      <path
+         fill="#ffe763"
+         stroke="none"
+         paint-order="stroke fill markers"
+         d="m 970.575,463.5 a 10.575,10.575 0 1 1 -1e-5,-0.0106"
+         id="path253" />
+      <g
+         id="g9170">
+        <path
+           fill="#111111"
+           stroke="none"
+           paint-order="stroke fill markers"
+           d="m 958.19998,461.25 a 1.35,2.6999999 0 1 1 -10e-6,-0.003"
+           id="path254" />
+        <g
+           clip-path="url(#nqeXUfFqMymW)"
+           id="g255">
+          <path
+             fill="#eeeeee"
+             stroke="none"
+             paint-order="stroke fill markers"
+             d="m 959.09998,461.25 a 1.35,1.35 0 1 1 -10e-6,-10e-4"
+             id="path255" />
+        </g>
+        <path
+           fill="none"
+           stroke="#111111"
+           paint-order="fill stroke markers"
+           d="m 958.19998,461.25 a 1.35,2.6999999 0 1 1 -10e-6,-0.003"
+           stroke-linecap="round"
+           stroke-miterlimit="10"
+           stroke-width="0.45"
+           stroke-dasharray="none"
+           id="path256" />
+      </g>
+      <g
+         id="g9171">
+        <path
+           fill="#111111"
+           stroke="none"
+           paint-order="stroke fill markers"
+           d="m 964.50002,461.25 a 1.35,2.6999999 0 1 1 0,-0.003"
+           id="path257" />
+        <g
+           clip-path="url(#CdcdPlKkELlH)"
+           id="g258">
+          <path
+             fill="#eeeeee"
+             stroke="none"
+             paint-order="stroke fill markers"
+             d="m 965.40002,461.25 a 1.35,1.35 0 1 1 0,-10e-4"
+             id="path258" />
+        </g>
+        <path
+           fill="none"
+           stroke="#111111"
+           paint-order="fill stroke markers"
+           d="m 964.50002,461.25 a 1.35,2.6999999 0 1 1 0,-0.003"
+           stroke-linecap="round"
+           stroke-miterlimit="10"
+           stroke-width="0.45"
+           stroke-dasharray="none"
+           id="path259" />
+      </g>
+      <path
+         fill="none"
+         stroke="#111111"
+         paint-order="fill stroke markers"
+         d="m 957.3,468 q 2.7,2.25 5.4,0"
+         stroke-linecap="round"
+         stroke-miterlimit="10"
+         stroke-width="0.675"
+         stroke-dasharray="none"
+         id="path260" />
+    </g>
+  </g>
+</svg>
